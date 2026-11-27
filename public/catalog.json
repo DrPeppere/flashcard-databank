@@ -40,5 +40,12 @@
     "doc": "CHEMQUIZ2",
     "file": "decks/ChemQuiz2.json",
     "folder": "Quiz 2"
+  },
+  {
+    "name": "Eukaryotic Microbes (Lab Slides)",
+    "subject": "Microbiology",
+    "doc": "EUKMIC",
+    "file": "decks/EukaryoticMicrobes.json",
+    "folder": "Lab Practical"
   }
 ]
