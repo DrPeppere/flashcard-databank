@@ -7,6 +7,9 @@ so anything pushed to `main` is live in the app's Library at once. No build step
 ## Layout
 - `public/catalog.json` - list of library decks: `name`, `subject`, `doc` (short label), `file` (path under
   `public/`), `folder` (library folder, e.g. "Exam 1", "Lab Practical").
+- `public/archive.json` - archived decks (same fields plus `archived` date). The app does not read it, so these
+  are hidden from the Library; their deck files stay in `public/decks/`. To bring one back, move its entry
+  back into `catalog.json` (drop `archived`).
 - `public/decks/*.json` - one deck per file: an array of cards
   `{ "sec": "section label", "q": "front", "a": "back", "img": "optional image path" }`.
   - `a` may contain `\n` line breaks (the app shows them).
