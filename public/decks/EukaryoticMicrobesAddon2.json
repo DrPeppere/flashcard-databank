@@ -1,0 +1,14 @@
+[
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth, classify it (nematode, trematode, or cestode), and name the stages shown.",
+    "a": "Strongyloides stercoralis (Nematode)\nRoundworm - threadworm (slide 5744)\n• Rhabditiform larva (L1): the stage normally found in stool; short mouth (buccal) canal, large genital primordium\n• Filariform larva (L3): infective stage; long and slender, notched tail, no sheath\n• Eggs are rarely seen in stool: they usually hatch inside the intestine\n• Larvae penetrate skin; can reinfect the same host (autoinfection)",
+    "img": "images/eukaryotic-microbes-addon/strongyloides.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth, classify it (nematode, trematode, or cestode), and name the stages shown.",
+    "a": "Necator americanus (Nematode)\nRoundworm - New World hookworm (slide 5725)\n• Egg: thin shell, oval, embryo dividing inside\n• Rhabditiform larva: long mouth (buccal) canal, small genital primordium\n• Filariform larva (L3): infective stage; pointed tail, sheathed\n• Mouthparts: cutting plates, not teeth (Ancylostoma has teeth)\n• Larvae burrow into skin (bare feet)",
+    "img": "images/eukaryotic-microbes-addon/necator.jpg"
+  }
+]

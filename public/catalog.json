@@ -5,5 +5,12 @@
     "doc": "EUKMIC",
     "file": "decks/EukaryoticMicrobes.json",
     "folder": "Lab Practical"
+  },
+  {
+    "name": "Eukaryotic Microbes Add-on 2 (Strongyloides + Necator)",
+    "subject": "Microbiology",
+    "doc": "EUKMIC",
+    "file": "decks/EukaryoticMicrobesAddon2.json",
+    "folder": "Lab Practical"
   }
 ]
