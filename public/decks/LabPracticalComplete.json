@@ -1,0 +1,436 @@
+[
+  {
+    "sec": "Fungi",
+    "q": "Identify this fungus.",
+    "a": "Aspergillus\nMold\n• Septate hyphae\n• Conidiophore ends in a swollen, round vesicle with spores radiating out all around (\"dandelion\" / sprinkler-head look)",
+    "img": "images/eukaryotic-microbes/p03.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Which mold is (a) and which is (b)?",
+    "a": "a = Aspergillus, b = Penicillium\nComparison\n• Aspergillus (a): round swollen head, spores radiate in all directions\n• Penicillium (b): branched, brush-like (\"paintbrush\") tips with chains of spores",
+    "img": "images/eukaryotic-microbes/p04.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Identify this fungus.",
+    "a": "Candida\nYeast\n• Budding yeast cells plus long pseudohyphae\n• Starred image on the slide: the long hypha-like strand\n• Causes candidiasis (thrush, yeast infections)\n• Study guide: use slide 7552 (avoid FI-5)",
+    "img": "images/eukaryotic-microbes/p05.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Identify this fungus.",
+    "a": "Coprinus\nMushroom (club fungus)\n• \"Inky cap\" mushroom; slide is a section of the gills\n• Dark spores (basidiospores) line the gill edges",
+    "img": "images/eukaryotic-microbes/p06.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Identify this fungus.",
+    "a": "Penicillium\nMold\n• Septate hyphae\n• Branched, brush-like (\"paintbrush\") conidiophores with chains of spores\n• Source of the antibiotic penicillin",
+    "img": "images/eukaryotic-microbes/p07.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Identify this fungus.",
+    "a": "Rhizopus\nMold (bread mold)\n• Non-septate (no cross walls) hyphae\n• Round, dark sporangia (spore sacs) on top of stalks\n• Black bread mold",
+    "img": "images/eukaryotic-microbes/p08.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Identify this fungus.",
+    "a": "Saccharomyces\nYeast\n• Small oval single cells, some budding\n• Baker's / brewer's yeast",
+    "img": "images/eukaryotic-microbes/p09.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Identify this organism.",
+    "a": "Lichen\nFungus + alga partnership\n• A fungus living together with an alga (or cyanobacterium)\n• Cross-section shows a layer of algal cells under the fungal surface",
+    "img": "images/eukaryotic-microbes/p10.jpg"
+  },
+  {
+    "sec": "Fungi",
+    "q": "Rhizopus has two structures on the study guide. What does a zygospore look like, and how is it different from a sporangium?",
+    "a": "Rhizopus zygospore (slide 2114)\nMold - sexual spore\n• Large, dark, round spore with a thick, rough / warty wall\n• Sits BETWEEN two hyphae, where + and - strains fused\n• Sporangium = asexual: round spore sac on TOP of a stalk\n• Zygospore = sexual: dark, bumpy ball in the MIDDLE between two hyphae"
+  },
+  {
+    "sec": "Algae",
+    "q": "Identify this alga.",
+    "a": "Chlamydomonas\nSingle-celled green alga\n• Small round/oval cells, often scattered or clumped\n• 2 flagella, cup-shaped chloroplast, eyespot",
+    "img": "images/eukaryotic-microbes/p12.jpg"
+  },
+  {
+    "sec": "Algae",
+    "q": "Identify this alga.",
+    "a": "Diatoms\nSingle-celled alga\n• Starred slide\n• Glass-like silica shell in two halves\n• Geometric shapes (boats, rods, circles)",
+    "img": "images/eukaryotic-microbes/p13.jpg"
+  },
+  {
+    "sec": "Algae",
+    "q": "Identify this alga.",
+    "a": "Dinoflagellates\nSingle-celled alga\n• Starred hint on the slide: \"Armor\"\n• Covered in armor-like plates\n• 2 flagella; can cause red tides",
+    "img": "images/eukaryotic-microbes/p14.jpg"
+  },
+  {
+    "sec": "Algae",
+    "q": "Identify this alga.",
+    "a": "Euglena\nSingle-celled alga\n• Starred note on the slide: \"Fish looking\" spindle shape\n• Alive: red eyespot, green/turquoise chloroplasts\n• One flagellum, no cell wall",
+    "img": "images/eukaryotic-microbes/p15.jpg"
+  },
+  {
+    "sec": "Algae",
+    "q": "Identify this alga.",
+    "a": "Spirogyra\nFilamentous green alga\n• Long unbranched filaments of cells\n• Spiral, ribbon-shaped chloroplasts (\"spiral staircase\")",
+    "img": "images/eukaryotic-microbes/p16.jpg"
+  },
+  {
+    "sec": "Algae",
+    "q": "Identify this alga.",
+    "a": "Volvox\nColonial green alga\n• Large hollow ball made of many small cells\n• Often has smaller daughter colonies inside",
+    "img": "images/eukaryotic-microbes/p17.jpg"
+  },
+  {
+    "sec": "Algae",
+    "q": "Identify this alga.",
+    "a": "Scenedesmus\nColonial green alga\n• Starred image on the slide\n• Small flat rows of 4 (2-8) cells side by side\n• Spines on the end cells",
+    "img": "images/eukaryotic-microbes/p18.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan.",
+    "a": "Amoeba\nAmoeba\n• Irregular shape that keeps changing\n• Moves with pseudopods (\"false feet\")",
+    "img": "images/eukaryotic-microbes/p20.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan and its stage.",
+    "a": "Entamoeba histolytica (trophozoites)\nAmoeba - trophozoite stage\n• IRREGULAR structure\n• May contain ingested red blood cells\n• Causes amoebic dysentery",
+    "img": "images/eukaryotic-microbes/p21.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan and its stage.",
+    "a": "Entamoeba histolytica (trophozoites)\nAmoeba - trophozoite stage\n• Irregular shape with pseudopods\n• Ingested red blood cells (dark dots)\n• One nucleus with a central dot (endosome)",
+    "img": "images/eukaryotic-microbes/p22.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan and its stage (circled).",
+    "a": "Entamoeba histolytica (cyst)\nAmoeba - cyst stage\n• CIRCLE structure\n• Round cyst (vs irregular trophozoite)",
+    "img": "images/eukaryotic-microbes/p23.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan and its stage.",
+    "a": "Giardia (trophozoites)\nFlagellate - trophozoite stage\n• Tear-drop / pear shape\n• 2 nuclei that look like eyes (a \"face\")\n• Several flagella, ventral sucking disk\n• Causes giardiasis (diarrhea)",
+    "img": "images/eukaryotic-microbes/p24.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan and its stage.",
+    "a": "Giardia (cyst)\nFlagellate - cyst stage\n• OVAL structure\n• Compare: Entamoeba cyst = CIRCLE",
+    "img": "images/eukaryotic-microbes/p25.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan.",
+    "a": "Paramecium\nCiliate\n• Slipper-shaped\n• Covered in cilia; oral groove",
+    "img": "images/eukaryotic-microbes/p26.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan.",
+    "a": "Plasmodium vivax\nBlood parasite (apicomplexan)\n• Blood smear: parasite seen INSIDE red blood cells\n• Causes malaria; spread by mosquitoes",
+    "img": "images/eukaryotic-microbes/p27.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan and its stage.",
+    "a": "Toxoplasma gondii (trophozoite)\nApicomplexan - trophozoite stage\n• Small crescent / banana-shaped cells\n• Cats are the main host; causes toxoplasmosis\n• Slide is a liver section (trophozoites in liver tissue)",
+    "img": "images/eukaryotic-microbes/p28.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan.",
+    "a": "Trichomonas vaginalis\nFlagellate\n• Pear-shaped, 4 front flagella\n• Undulating membrane (wavy edge), 1 nucleus\n• Sexually transmitted",
+    "img": "images/eukaryotic-microbes/p29.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Identify this protozoan.",
+    "a": "Trypanosoma gambiense\nFlagellate (blood parasite)\n• Wavy, ribbon-like cells BETWEEN red blood cells\n• Undulating membrane, one flagellum\n• African sleeping sickness; spread by tsetse flies",
+    "img": "images/eukaryotic-microbes/p30.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "Which one is Giardia and which is Trichomonas? How do you tell?",
+    "a": "Left = Trichomonas vaginalis, Right = Giardia trophozoite\nComparison\n• Trichomonas: pear-shaped, 4 front flagella, undulating membrane (wavy edge), 1 nucleus\n• Giardia: tear-drop / pear-shaped, 2 nuclei (look like eyes), multiple flagella, ventral sucking disk",
+    "img": "images/eukaryotic-microbes/p31.jpg"
+  },
+  {
+    "sec": "Protozoa",
+    "q": "The Paramecium slide (0388) shows 4 types. What do you name them on the practical?",
+    "a": "Paramecium (all 4)\nCiliate (protozoa)\n• You only need the genus: every type on the slide = Paramecium\n• Slipper-shaped, covered in cilia, oral groove"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Dipylidium (Cestode)\nTapeworm - egg packets and composite\n• Eggs come in clusters (egg packets)\n• Composite: chain of segments (proglottids)\n• Dog / cat tapeworm (spread by fleas)",
+    "img": "images/eukaryotic-microbes/p33.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Echinococcus (adult) (Cestode)\nTapeworm - adult\n• Very small tapeworm with only a few segments\n• Causes hydatid cysts",
+    "img": "images/eukaryotic-microbes/p34.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Taenia (eggs and larvae) (Cestode)\nTapeworm - eggs and larvae\n• Eggs: round with a thick, striped shell\n• Larvae: small bladder-like cysts (cysticerci)",
+    "img": "images/eukaryotic-microbes/p35.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Taenia pisiformis (adult) (Cestode)\nTapeworm - adult (pisiform)\n• Long, flat, segmented worms in the specimen block\n• Head (scolex) shown in the microscope image",
+    "img": "images/eukaryotic-microbes/p36.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Name tapeworms 1, 2 and 3.",
+    "a": "1 = Taenia, 2 = Dipylidium, 3 = Echinococcus\nComparison\n• 1 Taenia tapeworm (Taenia spp.)\n• 2 Dipylidium tapeworm (Dipylidium caninum)\n• 3 Echinococcus tapeworm (Echinococcus spp.) - the small one",
+    "img": "images/eukaryotic-microbes/p37.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Clonorchis (eggs and adult) (Trematode)\nFluke - eggs and adult\n• Eggs: small, oval with a lid\n• Adult: flat, leaf-shaped fluke\n• Chinese liver fluke (raw fish)",
+    "img": "images/eukaryotic-microbes/p38.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Fasciola (adult) (Trematode)\nFluke - adult\n• Large, flat, leaf-shaped fluke\n• Sheep liver fluke",
+    "img": "images/eukaryotic-microbes/p39.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Paragonimus (eggs) (Trematode)\nFluke - eggs\n• Large oval, yellow-brown eggs with a lid\n• Lung fluke (raw crabs / crayfish)",
+    "img": "images/eukaryotic-microbes/p40.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Paragonimus (adult) (Trematode)\nFluke - adult\n• Plump, oval fluke\n• Lung fluke",
+    "img": "images/eukaryotic-microbes/p41.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Schistosoma mansoni (eggs) (Trematode)\nFluke - eggs\n• Starred hint on the slide: \"Speech bubble\"\n• Large egg with a spine sticking out the side",
+    "img": "images/eukaryotic-microbes/p42.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Schistosoma mansoni (cercariae) (Trematode)\nFluke - cercariae\n• \"Swimming larvae stage\"\n• Forked tail; burrows into skin from water",
+    "img": "images/eukaryotic-microbes/p43.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Schistosoma mansoni (adult) (Trematode)\nFluke - adults (female, male, together)\n• Separate male and female worms\n• Male holds the female in a groove (\"adult together\")\n• Blood fluke",
+    "img": "images/eukaryotic-microbes/p44.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Necator (adult, egg, larvae) (Nematode)\nRoundworm - adult head, egg, infective larvae\n• Hookworm (Necator americanus)\n• Adult (head), egg (circled), infective larvae\n• Larvae burrow into skin (bare feet)",
+    "img": "images/eukaryotic-microbes/p45.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Strongyloides (larvae) (Nematode)\nRoundworm - larvae\n• Threadworm\n• Larvae seen in the field (40x)",
+    "img": "images/eukaryotic-microbes/p46.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth and classify it (nematode, trematode, or cestode).",
+    "a": "Trichinella spiralis (muscle section, male and female) (Nematode)\nRoundworm - larvae in muscle, adults\n• Larvae curled up in muscle tissue\n• Male and female adult worms\n• From undercooked pork",
+    "img": "images/eukaryotic-microbes/p47.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth, classify it (nematode, trematode, or cestode), and name the stages shown.",
+    "a": "Strongyloides stercoralis (Nematode)\nRoundworm - threadworm (slide 5744)\n• Rhabditiform larva (L1): the stage normally found in stool; short mouth (buccal) canal, large genital primordium\n• Filariform larva (L3): infective stage; long and slender, notched tail, no sheath\n• Eggs are rarely seen in stool: they usually hatch inside the intestine\n• Larvae penetrate skin; can reinfect the same host (autoinfection)",
+    "img": "images/eukaryotic-microbes-addon/strongyloides.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Identify this helminth, classify it (nematode, trematode, or cestode), and name the stages shown.",
+    "a": "Necator americanus (Nematode)\nRoundworm - New World hookworm (slide 5725)\n• Egg: thin shell, oval, embryo dividing inside\n• Rhabditiform larva: long mouth (buccal) canal, small genital primordium\n• Filariform larva (L3): infective stage; pointed tail, sheathed\n• Mouthparts: cutting plates, not teeth (Ancylostoma has teeth)\n• Larvae burrow into skin (bare feet)",
+    "img": "images/eukaryotic-microbes-addon/necator.jpg"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Ascaris eggs: what do they look like, and how do you classify Ascaris?",
+    "a": "Ascaris lumbricoides (eggs) (Nematode)\nRoundworm - eggs (slides 5673 & 5672)\n• Oval to round, brownish (bile-stained)\n• Thick shell with a bumpy, wavy outer coat (mammillated)\n• Unfertilized eggs: longer and thinner-shelled\n• Giant intestinal roundworm; eggs swallowed from soil"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Ascaris adults: how do you tell the male from the female?",
+    "a": "Ascaris lumbricoides (male & female adults) (Nematode)\nRoundworm - adults\n• Large, round, unsegmented worms with tapered ends; cream / pinkish\n• Female: bigger, straight tail\n• Male: smaller, tail curled / hooked\n• Separate sexes = typical nematode"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Enterobius eggs: what do they look like, and how do you classify Enterobius?",
+    "a": "Enterobius vermicularis (eggs) (Nematode)\nRoundworm - pinworm eggs (slides 5695 & 5693)\n• Oval but FLAT on one side (lopsided / \"D\" shape)\n• Thin, clear shell; often a larva curled inside\n• Collected with the tape test around the anus"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Enterobius adult: what does it look like?",
+    "a": "Enterobius vermicularis (adult) (Nematode)\nRoundworm - pinworm adult\n• Small, white, thread-like worm\n• Female: long, sharply pointed \"pin\" tail\n• Male: smaller, curled tail\n• Wing-like swellings at the head (cephalic alae)\n• Common in children; causes anal itching"
+  },
+  {
+    "sec": "Helminths",
+    "q": "Strongyloides eggs: what do they look like, and why are larvae what you usually find?",
+    "a": "Strongyloides stercoralis (eggs) (Nematode)\nRoundworm - threadworm eggs (slide 5744)\n• Thin-shelled, oval; look like hookworm eggs, often with a larva inside\n• Eggs usually hatch inside the intestine, so stool shows larvae, not eggs\n• Larvae are the key ID for Strongyloides"
+  },
+  {
+    "sec": "Classification",
+    "q": "Which organisms on the practical list are FUNGI?",
+    "a": "Fungi (7)\n• Molds: Aspergillus, Penicillium, Rhizopus\n• Yeasts: Candida, Saccharomyces\n• Mushroom: Coprinus\n• Lichen (fungus + alga partnership)"
+  },
+  {
+    "sec": "Classification",
+    "q": "Which organisms on the practical list are PROTOZOA?",
+    "a": "Protozoa (8)\n• Amoebae: Amoeba proteus, Entamoeba histolytica\n• Flagellates: Giardia, Trichomonas vaginalis, Trypanosoma gambiense\n• Ciliate: Paramecium\n• Apicomplexans: Plasmodium vivax, Toxoplasma gondii"
+  },
+  {
+    "sec": "Classification",
+    "q": "Which organisms on the practical list are ALGAE?",
+    "a": "Algae (7)\n• Single cells: Chlamydomonas, Diatoms, Dinoflagellates, Euglena\n• Colonies: Volvox, Scenedesmus\n• Filament: Spirogyra"
+  },
+  {
+    "sec": "Classification",
+    "q": "Which organisms on the practical list are HELMINTHS?",
+    "a": "Helminths (14)\n• Nematodes: Ascaris, Enterobius, Necator, Strongyloides, Trichinella\n• Trematodes: Clonorchis, Fasciola, Paragonimus, Schistosoma\n• Cestodes: Dipylidium, Echinococcus, Taenia"
+  },
+  {
+    "sec": "Classification",
+    "q": "Which helminths are NEMATODES, and what do nematodes look like?",
+    "a": "Nematodes = roundworms (5)\n• Ascaris, Enterobius, Necator, Strongyloides, Trichinella\n• Round in cross-section, NOT segmented\n• Separate male and female worms"
+  },
+  {
+    "sec": "Classification",
+    "q": "Which helminths are TREMATODES, and what do trematodes look like?",
+    "a": "Trematodes = flukes (4)\n• Clonorchis, Fasciola, Paragonimus, Schistosoma\n• Flat, leaf-shaped, NOT segmented, with suckers\n• Most are hermaphrodites; Schistosoma has separate sexes\n• Eggs usually have a lid (operculum); Schistosoma eggs have a spine instead"
+  },
+  {
+    "sec": "Classification",
+    "q": "Which helminths are CESTODES, and what do cestodes look like?",
+    "a": "Cestodes = tapeworms (3)\n• Dipylidium, Echinococcus, Taenia\n• Flat, ribbon-like, SEGMENTED (proglottids)\n• Head (scolex) with suckers and often hooks"
+  },
+  {
+    "sec": "Classification",
+    "q": "Tricky ones: which group are Euglena, Chlamydomonas, Candida, Saccharomyces, and Lichen?",
+    "a": "Watch these on the practical\n• Euglena & Chlamydomonas = ALGAE (they swim, but they have chloroplasts)\n• Dinoflagellates = ALGAE (2 flagella, armor plates)\n• Candida & Saccharomyces = FUNGI (yeasts), not protozoa\n• Lichen = FUNGUS living with an alga"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Simple stain: what does it use, and what does the slide show?",
+    "a": "Simple stain\n• One basic dye (methylene blue, crystal violet, or safranin)\n• All cells are the SAME color\n• Used to see shape, arrangement, and size only"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Gram stain: what are the steps, and what color is each result?",
+    "a": "Gram stain (differential)\n• Steps: crystal violet -> iodine (mordant) -> alcohol (decolorizer) -> safranin\n• Gram-positive = PURPLE (thick peptidoglycan holds the dye)\n• Gram-negative = PINK / RED (thin wall loses the purple, takes the safranin)"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Gram stain: what mistakes cause a false result?",
+    "a": "Gram stain errors\n• Too much alcohol: Gram-positive cells look pink\n• Too little alcohol: Gram-negative cells look purple\n• Old cultures can stain Gram-variable\n• Smear too thick: uneven staining"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Acid-fast stain: what are the colors, and which bacteria are acid-fast?",
+    "a": "Acid-fast stain (Ziehl-Neelsen)\n• Acid-fast = RED / PINK (keep carbol fuchsin)\n• Non-acid-fast = BLUE (methylene blue counterstain)\n• Acid-fast: Mycobacterium (TB, leprosy), Nocardia\n• Why: waxy mycolic acid in the cell wall"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Endospore stain: what are the colors, and which bacteria make endospores?",
+    "a": "Endospore stain (Schaeffer-Fulton)\n• Endospores = GREEN (malachite green, driven in with heat)\n• Vegetative cells = PINK / RED (safranin)\n• Spore position: central, subterminal, or terminal\n• Terminal swollen spore = \"drumstick\" (Clostridium tetani)\n• Spore formers: Bacillus, Clostridium"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Capsule stain: what does a capsule look like on the slide?",
+    "a": "Capsule stain\n• Background is dark; cells are stained\n• Capsule = CLEAR / pale HALO around each cell\n• Not heat-fixed (heat shrinks or destroys the capsule)\n• Examples: Klebsiella, Streptococcus pneumoniae"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Negative stain: what does it stain, and what does the slide look like?",
+    "a": "Negative stain\n• Acidic dye (nigrosin or India ink) colors the BACKGROUND\n• Cells stay CLEAR / unstained\n• No heat fixing: shows true size and shape\n• Used as part of the capsule stain"
+  },
+  {
+    "sec": "Bacteria - Stains",
+    "q": "Flagella stain: why is it needed, and what are the flagella arrangements?",
+    "a": "Flagella stain\n• A mordant coats and thickens flagella so they show up under a light microscope\n• Monotrichous: 1 flagellum at one end\n• Lophotrichous: tuft at one end\n• Amphitrichous: flagella at both ends\n• Peritrichous: flagella all over the cell"
+  },
+  {
+    "sec": "Bacteria - Shapes",
+    "q": "What are the three basic bacterial shapes?",
+    "a": "Bacterial shapes\n• Coccus = round / sphere\n• Bacillus = rod\n• Spiral = vibrio, spirillum, or spirochete"
+  },
+  {
+    "sec": "Bacteria - Shapes",
+    "q": "Name the coccus arrangements.",
+    "a": "Coccus arrangements\n• Diplococci: pairs (Neisseria, S. pneumoniae)\n• Streptococci: chains\n• Tetrads: groups of 4\n• Sarcinae: cubes of 8\n• Staphylococci: grape-like clusters"
+  },
+  {
+    "sec": "Bacteria - Shapes",
+    "q": "Name the bacillus arrangements.",
+    "a": "Bacillus arrangements\n• Single bacillus\n• Diplobacilli: pairs of rods\n• Streptobacilli: chains of rods\n• Coccobacilli: short, oval rods (between a coccus and a rod)"
+  },
+  {
+    "sec": "Bacteria - Shapes",
+    "q": "How do you tell a vibrio, a spirillum, and a spirochete apart?",
+    "a": "Spiral forms\n• Vibrio: curved, comma-shaped rod (Vibrio cholerae)\n• Spirillum: RIGID helix, flagella on the outside\n• Spirochete: FLEXIBLE corkscrew, moves with axial filaments (Treponema, Borrelia)"
+  },
+  {
+    "sec": "Bacteria - Slide ID",
+    "q": "Slide: purple cocci in grape-like clusters. What are you looking at?",
+    "a": "Gram-positive staphylococci\n• Purple = Gram-positive\n• Clusters = staphylo- arrangement (e.g. Staphylococcus aureus)"
+  },
+  {
+    "sec": "Bacteria - Slide ID",
+    "q": "Slide: purple cocci in chains. What are you looking at?",
+    "a": "Gram-positive streptococci\n• Purple = Gram-positive\n• Chains = strepto- arrangement"
+  },
+  {
+    "sec": "Bacteria - Slide ID",
+    "q": "Slide: pink rods after a Gram stain. What are you looking at?",
+    "a": "Gram-negative bacilli\n• Pink / red = Gram-negative\n• Rods = bacilli (e.g. E. coli)"
+  },
+  {
+    "sec": "Bacteria - Slide ID",
+    "q": "Slide: red rods mixed with blue cells. What stain is it, and what are the red rods?",
+    "a": "Acid-fast stain\n• Red rods = acid-fast (e.g. Mycobacterium)\n• Blue cells = non-acid-fast"
+  },
+  {
+    "sec": "Bacteria - Slide ID",
+    "q": "Slide: pink rods with green ovals inside or at the ends. What stain is it?",
+    "a": "Endospore stain\n• Green = endospores\n• Pink = vegetative cells\n• Note where the spore sits: central, subterminal, or terminal"
+  },
+  {
+    "sec": "Bacteria - Slide ID",
+    "q": "Slide: dark background with stained cells, each surrounded by a clear zone. What structure is shown?",
+    "a": "Capsule (capsule stain)\n• Clear halo = capsule\n• Dark background = negative stain part"
+  },
+  {
+    "sec": "Bacteria - Slide ID",
+    "q": "Which stain shows each structure: capsule, endospore, flagella, and cell wall type?",
+    "a": "Stain -> structure\n• Capsule: capsule stain (clear halo)\n• Endospore: Schaeffer-Fulton endospore stain (green spores)\n• Flagella: flagella stain (mordant thickens them)\n• Cell wall type: Gram stain or acid-fast stain"
+  }
+]
