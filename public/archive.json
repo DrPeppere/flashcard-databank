@@ -46,5 +46,13 @@
     "file": "decks/ChemQuiz2.json",
     "folder": "Quiz 2",
     "archived": "2026-11-27"
+  },
+  {
+    "name": "Lab Practical: Name Lists (by Group)",
+    "subject": "Microbiology",
+    "doc": "LABPRAC",
+    "file": "decks/LabPracticalNameLists.json",
+    "folder": "Lab Practical",
+    "archived": "2026-12-02"
   }
 ]

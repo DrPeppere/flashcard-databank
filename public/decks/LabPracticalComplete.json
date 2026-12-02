@@ -1,23 +1,343 @@
 [
   {
-    "sec": "Name Lists",
+    "sec": "Key Vocabulary",
     "q": "List all 7 FUNGI on the practical (study-guide order).",
     "a": "FUNGI (7)\n1. Aspergillus\n2. Candida\n3. Coprinus\n4. Penicillium\n5. Rhizopus\n6. Saccharomyces\n7. Lichen"
   },
   {
-    "sec": "Name Lists",
+    "sec": "Key Vocabulary",
     "q": "List all 8 PROTOZOA on the practical (study-guide order).",
     "a": "PROTOZOA (8)\n1. Amoeba proteus\n2. Entamoeba histolytica\n3. Giardia\n4. Paramecium\n5. Plasmodium vivax\n6. Toxoplasma gondii\n7. Trichomonas vaginalis\n8. Trypanosoma gambiense"
   },
   {
-    "sec": "Name Lists",
+    "sec": "Key Vocabulary",
     "q": "List all 7 ALGAE on the practical (study-guide order).",
     "a": "ALGAE (7)\n1. Chlamydomonas\n2. Diatoms\n3. Dinoflagellates\n4. Euglena\n5. Spirogyra\n6. Volvox\n7. Scenedesmus"
   },
   {
-    "sec": "Name Lists",
+    "sec": "Key Vocabulary",
     "q": "List all 12 HELMINTHS on the practical (study-guide order).",
     "a": "HELMINTHS (12)\n1. Ascaris (N)\n2. Clonorchis (T)\n3. Dipylidium (C)\n4. Echinococcus (C)\n5. Enterobius (N)\n6. Fasciola (T)\n7. Necator (N)\n8. Paragonimus (T)\n9. Schistosoma (T)\n10. Strongyloides (N)\n11. Taenia (C)\n12. Trichinella (N)\nN = nematode, T = trematode, C = cestode"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "FUNGI: give the key ID words for each of the 7.",
+    "a": "FUNGI: names + keywords\n1. Aspergillus: septate; round \"sprinkler head\" of conidia\n2. Candida: budding yeast + pseudohyphae\n3. Coprinus: inky cap mushroom; gills lined with basidiospores\n4. Penicillium: septate; \"paintbrush\" chains of conidia\n5. Rhizopus: NON-septate; sporangia + zygospores\n6. Saccharomyces: small oval budding yeast\n7. Lichen: fungus + alga partnership"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "PROTOZOA: give the key ID words for each of the 8.",
+    "a": "PROTOZOA: names + keywords\n1. Amoeba proteus: pseudopods; shape keeps changing\n2. Entamoeba histolytica: trophozoite = irregular, eats RBCs; cyst = CIRCLE\n3. Giardia: \"face\" (2 nuclei), sucking disk; cyst = OVAL\n4. Paramecium: slipper shape, cilia, oral groove\n5. Plasmodium vivax: INSIDE red blood cells; malaria\n6. Toxoplasma gondii: crescent trophozoites; liver section\n7. Trichomonas vaginalis: 4 front flagella, undulating membrane\n8. Trypanosoma gambiense: wavy ribbons BETWEEN red blood cells"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "ALGAE: give the key ID words for each of the 7.",
+    "a": "ALGAE: names + keywords\n1. Chlamydomonas: 2 flagella, cup chloroplast, eyespot\n2. Diatoms: glass (silica) shells; geometric shapes\n3. Dinoflagellates: armor plates; 2 flagella\n4. Euglena: \"fish\" shape, red eyespot, 1 flagellum\n5. Spirogyra: filament with spiral chloroplasts\n6. Volvox: hollow ball colony with daughter colonies\n7. Scenedesmus: rows of 4 cells with end spines"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "HELMINTHS: give the key ID words for each of the 12.",
+    "a": "HELMINTHS: names + keywords\n1. Ascaris (N): bumpy (mammillated) eggs; big male/female worms\n2. Clonorchis (T): small lidded eggs; Chinese liver fluke\n3. Dipylidium (C): egg packets; chain of proglottids\n4. Echinococcus (C): tiny tapeworm, few segments; hydatid cyst\n5. Enterobius (N): lopsided (D-shaped) eggs; pinworm\n6. Fasciola (T): large leaf-shaped fluke; sheep liver fluke\n7. Necator (N): hookworm; cutting plates; filariform larvae\n8. Paragonimus (T): large lidded eggs; lung fluke\n9. Schistosoma (T): spined egg, forked-tail cercariae, male holds female\n10. Strongyloides (N): larvae (not eggs) in stool\n11. Taenia (C): striped eggs, cysticerci, scolex\n12. Trichinella (N): larvae coiled in muscle\nN = nematode, T = trematode, C = cestode"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Hyphae",
+    "a": "Hyphae\n• Long, thread-like filaments that make up the body of a mold.\n• Seen on: All the molds"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Septate hyphae",
+    "a": "Septate hyphae\n• Hyphae divided into separate cells by cross walls (septa).\n• Seen on: Aspergillus, Penicillium"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Non-septate (coenocytic) hyphae",
+    "a": "Non-septate (coenocytic) hyphae\n• Hyphae with NO cross walls: one long continuous tube with many nuclei.\n• Seen on: Rhizopus"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Mycelium",
+    "a": "Mycelium\n• The tangled mass of hyphae: the fuzzy part of a mold you can see.\n• Seen on: Molds"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Conidia",
+    "a": "Conidia\n• Asexual spores made in chains or clusters at the tip of a hypha, NOT inside a sac.\n• Seen on: Aspergillus, Penicillium"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Conidiophore",
+    "a": "Conidiophore\n• The stalk that holds the conidia. Aspergillus: swollen round head. Penicillium: branched brush.\n• Seen on: Aspergillus, Penicillium"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Sporangium (sporangia)",
+    "a": "Sporangium (sporangia)\n• A sac on top of a stalk that is filled with asexual spores.\n• Seen on: Rhizopus"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Zygospore",
+    "a": "Zygospore\n• Thick-walled, dark SEXUAL spore formed where two hyphae fuse.\n• Seen on: Rhizopus"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Budding",
+    "a": "Budding\n• Asexual reproduction where a small daughter cell grows off the parent cell.\n• Seen on: Saccharomyces, Candida"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Pseudohyphae",
+    "a": "Pseudohyphae\n• Chains of buds that stay attached and stretch out like hyphae.\n• Seen on: Candida"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Yeast vs. mold",
+    "a": "Yeast vs. mold\n• Yeast = single oval cells that bud. Mold = many-celled hyphae.\n• Seen on: Yeasts: Candida, Saccharomyces"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Basidiospores / gills",
+    "a": "Basidiospores / gills\n• Mushroom spores made on club-shaped cells (basidia) that line the gills under the cap.\n• Seen on: Coprinus"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Fungi): Lichen",
+    "a": "Lichen\n• A partnership of a fungus with an alga (or cyanobacterium) living together as one.\n• Seen on: Lichen"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Trophozoite",
+    "a": "Trophozoite\n• The active, feeding, moving stage of a protozoan.\n• Seen on: Entamoeba, Giardia, Toxoplasma"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Cyst",
+    "a": "Cyst\n• Dormant, tough-walled resting stage that survives outside the body and spreads infection.\n• Seen on: Entamoeba (round), Giardia (oval)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Pseudopods",
+    "a": "Pseudopods\n• \"False feet\": temporary bulges of the cell used to move and engulf food.\n• Seen on: Amoeba, Entamoeba"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Cilia",
+    "a": "Cilia\n• Many short, hair-like structures covering the cell; beat to move it.\n• Seen on: Paramecium"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Flagellum (flagella)",
+    "a": "Flagellum (flagella)\n• Long, whip-like tail; cells have only one or a few.\n• Seen on: Giardia, Trichomonas, Trypanosoma, Euglena"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Undulating membrane",
+    "a": "Undulating membrane\n• Wavy, fin-like membrane along the side of the cell, attached to a flagellum.\n• Seen on: Trichomonas, Trypanosoma"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Ventral sucking disk",
+    "a": "Ventral sucking disk\n• Suction cup on the underside used to attach to the intestine wall.\n• Seen on: Giardia"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Oral groove",
+    "a": "Oral groove\n• Funnel-shaped channel that works as a mouth.\n• Seen on: Paramecium"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Endosome (karyosome)",
+    "a": "Endosome (karyosome)\n• Small dark dot in the center of the nucleus.\n• Seen on: Entamoeba histolytica"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Apicomplexan",
+    "a": "Apicomplexan\n• Parasite with no movement structures that uses a special tip (apical complex) to invade host cells.\n• Seen on: Plasmodium, Toxoplasma"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Protozoa): Vector",
+    "a": "Vector\n• An animal that carries a disease from host to host.\n• Seen on: Mosquito (Plasmodium), tsetse fly (Trypanosoma)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Chloroplast",
+    "a": "Chloroplast\n• Green structure that does photosynthesis.\n• Seen on: Spirogyra (spiral ribbon), Chlamydomonas (cup)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Eyespot (stigma)",
+    "a": "Eyespot (stigma)\n• Red, light-sensing spot that helps the cell swim toward light.\n• Seen on: Euglena, Chlamydomonas"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Colony",
+    "a": "Colony\n• A group of cells living together as one unit.\n• Seen on: Volvox, Scenedesmus"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Daughter colonies",
+    "a": "Daughter colonies\n• Small new colonies growing inside a parent colony.\n• Seen on: Volvox"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Filament",
+    "a": "Filament\n• Cells joined end-to-end in a long thread.\n• Seen on: Spirogyra"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Frustule",
+    "a": "Frustule\n• The glass-like silica shell, in two halves that fit together.\n• Seen on: Diatoms"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Theca (armor plates)",
+    "a": "Theca (armor plates)\n• Cellulose plates covering the cell like armor.\n• Seen on: Dinoflagellates"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Pellicle",
+    "a": "Pellicle\n• Flexible outer layer used instead of a cell wall; lets the cell bend.\n• Seen on: Euglena"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Algae): Red tide",
+    "a": "Red tide\n• A huge bloom of dinoflagellates that colors water and can release toxins.\n• Seen on: Dinoflagellates"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Helminth",
+    "a": "Helminth\n• A parasitic worm.\n• Seen on: All the worm slides"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Nematode",
+    "a": "Nematode\n• Roundworm: round in cross-section, not segmented, separate sexes.\n• Seen on: Ascaris, Enterobius, Necator, Strongyloides, Trichinella"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Trematode",
+    "a": "Trematode\n• Fluke: flat, leaf-shaped, not segmented, with suckers.\n• Seen on: Clonorchis, Fasciola, Paragonimus, Schistosoma"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Cestode",
+    "a": "Cestode\n• Tapeworm: flat, ribbon-like, made of segments (proglottids).\n• Seen on: Dipylidium, Echinococcus, Taenia"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Proglottid",
+    "a": "Proglottid\n• One segment of a tapeworm; holds reproductive organs and eggs.\n• Seen on: Dipylidium, Taenia"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Scolex",
+    "a": "Scolex\n• Tapeworm head with suckers (and often hooks) that grip the intestine.\n• Seen on: Taenia"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Operculum",
+    "a": "Operculum\n• A lid or cap at one end of an egg.\n• Seen on: Clonorchis, Paragonimus, Fasciola eggs"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Mammillated",
+    "a": "Mammillated\n• Bumpy, wavy outer coat on an egg.\n• Seen on: Ascaris eggs"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Cercaria (cercariae)",
+    "a": "Cercaria (cercariae)\n• Free-swimming fluke larva with a forked tail that burrows into skin.\n• Seen on: Schistosoma"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Cysticercus (cysticerci)",
+    "a": "Cysticercus (cysticerci)\n• Bladder-like larval cyst of a tapeworm found in tissue.\n• Seen on: Taenia larvae"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Hydatid cyst",
+    "a": "Hydatid cyst\n• Large fluid-filled cyst of tapeworm larvae in organs like the liver or lungs.\n• Seen on: Echinococcus"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Rhabditiform larva",
+    "a": "Rhabditiform larva\n• Early, feeding, non-infective larva (L1).\n• Seen on: Strongyloides (found in stool), Necator"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Filariform larva",
+    "a": "Filariform larva\n• Infective larva (L3): long and slender, burrows into skin.\n• Seen on: Necator, Strongyloides"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Encysted larva",
+    "a": "Encysted larva\n• Larva curled up inside a protective cyst in tissue.\n• Seen on: Trichinella (in muscle)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Hermaphrodite",
+    "a": "Hermaphrodite\n• One worm with both male and female organs.\n• Seen on: Most flukes and tapeworms (NOT Schistosoma)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Helminths): Definitive vs. intermediate host",
+    "a": "Definitive vs. intermediate host\n• Definitive host: where the adult worm lives and reproduces. Intermediate host: where the larval stage lives.\n• Seen on: e.g. Taenia: human = definitive, pig/cow = intermediate"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Arrangement prefixes",
+    "a": "Arrangement prefixes\n• Diplo- = pairs. Strepto- = chains. Staphylo- = grape-like clusters. Tetrad = 4. Sarcina = cube of 8.\n• Seen on: Bacterial shape slides"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Primary stain",
+    "a": "Primary stain\n• The first dye applied in a stain.\n• Seen on: Crystal violet (Gram), carbol fuchsin (acid-fast), malachite green (endospore)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Mordant",
+    "a": "Mordant\n• A chemical that makes a dye stick to the cell more strongly.\n• Seen on: Iodine in the Gram stain"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Decolorizer",
+    "a": "Decolorizer\n• Removes the primary dye from cells that can't hold it.\n• Seen on: Alcohol (Gram), acid-alcohol (acid-fast)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Counterstain",
+    "a": "Counterstain\n• A second dye of a contrasting color that stains the decolorized cells.\n• Seen on: Safranin (Gram, endospore), methylene blue (acid-fast)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Heat fixing",
+    "a": "Heat fixing\n• Passing the smear through a flame to kill cells and stick them to the slide.\n• Seen on: Most stains (NOT capsule or negative stains)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Peptidoglycan",
+    "a": "Peptidoglycan\n• The mesh that makes up the bacterial cell wall; thick in Gram-positive cells.\n• Seen on: Gram stain"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Mycolic acid",
+    "a": "Mycolic acid\n• Waxy lipid in the cell wall that makes cells acid-fast.\n• Seen on: Mycobacterium (acid-fast stain)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Endospore",
+    "a": "Endospore\n• Tough, dormant structure some bacteria form to survive harsh conditions; NOT reproduction.\n• Seen on: Bacillus, Clostridium (endospore stain)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Capsule",
+    "a": "Capsule\n• Sticky outer layer around the cell that protects it from being eaten by white blood cells.\n• Seen on: Capsule stain (clear halo)"
+  },
+  {
+    "sec": "Key Vocabulary",
+    "q": "Key term (Bacteria): Flagella arrangements",
+    "a": "Flagella arrangements\n• Monotrichous = 1 at one end. Lophotrichous = tuft at one end. Amphitrichous = both ends. Peritrichous = all over.\n• Seen on: Flagella stain"
   },
   {
     "sec": "Fungi",
