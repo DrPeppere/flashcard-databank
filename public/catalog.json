@@ -1,33 +1,5 @@
 [
   {
-    "name": "Lab Practical: Key Vocabulary (Names + Terms)",
-    "subject": "Microbiology",
-    "doc": "LABPRAC",
-    "file": "decks/LabPracticalKeyVocab.json",
-    "folder": "Lab Practical"
-  },
-  {
-    "name": "Eukaryotic Microbes (Lab Slides)",
-    "subject": "Microbiology",
-    "doc": "EUKMIC",
-    "file": "decks/EukaryoticMicrobes.json",
-    "folder": "Lab Practical"
-  },
-  {
-    "name": "Eukaryotic Microbes Add-on 2 (Strongyloides + Necator)",
-    "subject": "Microbiology",
-    "doc": "EUKMIC",
-    "file": "decks/EukaryoticMicrobesAddon2.json",
-    "folder": "Lab Practical"
-  },
-  {
-    "name": "Lab Practical Add-on 3 (Missing Slides, Classification, Bacteria)",
-    "subject": "Microbiology",
-    "doc": "LABPRAC",
-    "file": "decks/LabPracticalAddon3.json",
-    "folder": "Lab Practical"
-  },
-  {
     "name": "Lab Practical: Complete (All Decks Combined)",
     "subject": "Microbiology",
     "doc": "LABPRAC",
