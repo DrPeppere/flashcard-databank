@@ -1,5 +1,25 @@
 [
   {
+    "sec": "Name Lists",
+    "q": "List all 7 FUNGI on the practical (study-guide order).",
+    "a": "FUNGI (7)\n1. Aspergillus\n2. Candida\n3. Coprinus\n4. Penicillium\n5. Rhizopus\n6. Saccharomyces\n7. Lichen"
+  },
+  {
+    "sec": "Name Lists",
+    "q": "List all 8 PROTOZOA on the practical (study-guide order).",
+    "a": "PROTOZOA (8)\n1. Amoeba proteus\n2. Entamoeba histolytica\n3. Giardia\n4. Paramecium\n5. Plasmodium vivax\n6. Toxoplasma gondii\n7. Trichomonas vaginalis\n8. Trypanosoma gambiense"
+  },
+  {
+    "sec": "Name Lists",
+    "q": "List all 7 ALGAE on the practical (study-guide order).",
+    "a": "ALGAE (7)\n1. Chlamydomonas\n2. Diatoms\n3. Dinoflagellates\n4. Euglena\n5. Spirogyra\n6. Volvox\n7. Scenedesmus"
+  },
+  {
+    "sec": "Name Lists",
+    "q": "List all 12 HELMINTHS on the practical (study-guide order).",
+    "a": "HELMINTHS (12)\n1. Ascaris (N)\n2. Clonorchis (T)\n3. Dipylidium (C)\n4. Echinococcus (C)\n5. Enterobius (N)\n6. Fasciola (T)\n7. Necator (N)\n8. Paragonimus (T)\n9. Schistosoma (T)\n10. Strongyloides (N)\n11. Taenia (C)\n12. Trichinella (N)\nN = nematode, T = trematode, C = cestode"
+  },
+  {
     "sec": "Fungi",
     "q": "Identify this fungus.",
     "a": "Aspergillus\nMold\n• Septate hyphae\n• Conidiophore ends in a swollen, round vesicle with spores radiating out all around (\"dandelion\" / sprinkler-head look)",
@@ -316,7 +336,7 @@
   {
     "sec": "Classification",
     "q": "Which organisms on the practical list are HELMINTHS?",
-    "a": "Helminths (14)\n• Nematodes: Ascaris, Enterobius, Necator, Strongyloides, Trichinella\n• Trematodes: Clonorchis, Fasciola, Paragonimus, Schistosoma\n• Cestodes: Dipylidium, Echinococcus, Taenia"
+    "a": "Helminths (12)\n• Nematodes: Ascaris, Enterobius, Necator, Strongyloides, Trichinella\n• Trematodes: Clonorchis, Fasciola, Paragonimus, Schistosoma\n• Cestodes: Dipylidium, Echinococcus, Taenia"
   },
   {
     "sec": "Classification",

@@ -26,5 +26,12 @@
     "doc": "LABPRAC",
     "file": "decks/LabPracticalComplete.json",
     "folder": "Lab Practical"
+  },
+  {
+    "name": "Lab Practical: Name Lists (by Group)",
+    "subject": "Microbiology",
+    "doc": "LABPRAC",
+    "file": "decks/LabPracticalNameLists.json",
+    "folder": "Lab Practical"
   }
 ]
