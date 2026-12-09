@@ -94,5 +94,13 @@
     "file": "decks/FinalExamFull.json",
     "folder": "Final Exam",
     "archived": "2026-12-09"
+  },
+  {
+    "name": "Lab Practical: Complete (All Decks Combined)",
+    "subject": "Microbiology",
+    "doc": "LABPRAC",
+    "file": "decks/LabPracticalComplete.json",
+    "folder": "Lab Practical",
+    "archived": "2026-12-09"
   }
 ]
