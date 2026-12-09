@@ -5,5 +5,12 @@
     "doc": "LABPRAC",
     "file": "decks/LabPracticalComplete.json",
     "folder": "Lab Practical"
+  },
+  {
+    "name": "Final Exam: Ch 10–13 + Old Material Review",
+    "subject": "Microbiology",
+    "doc": "FINAL",
+    "file": "decks/FinalExam.json",
+    "folder": "Final Exam"
   }
 ]
