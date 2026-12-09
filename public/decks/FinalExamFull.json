@@ -1,0 +1,1162 @@
+[
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Phage typing",
+    "a": "Identifies bacterial species/strains by which bacteriophages can infect and lyse them.\nA bacterial lawn is exposed to different phages; clear areas (plaques) show which phages lyse that strain. Used to trace outbreak sources (e.g., Staphylococcus, Salmonella)."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "G-C content (DNA base composition)",
+    "a": "The percentage of a DNA's bases that are guanine + cytosine (mol% G+C).\nOrganisms whose G+C % differ by more than ~10% are probably NOT closely related. Similar G+C does NOT prove they are related (same %, different sequence)."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Antiserum agglutination (slide agglutination)",
+    "a": "Serological test: antiserum containing antibodies against a known microbe is mixed with an unknown bacterium on a slide.\nIf the cells clump (agglutinate), the unknown is the same species/serotype (strain) the antiserum was made against. Fast ID of Salmonella, Shigella, Streptococcus serotypes."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Ribosomal RNA (rRNA) sequencing",
+    "a": "Determining the base sequence of rRNA (small subunit: 16S in prokaryotes, 18S in eukaryotes) and comparing it between organisms.\nThe more similar the sequence, the more closely related. rRNA sequencing (Carl Woese) gave the three-domain system and is used to build phylogenetic trees."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "DNA probe",
+    "a": "A short, labeled (fluorescent/radioactive) single strand of DNA that is complementary to a sequence unique to one organism.\nIf it hybridizes (binds) to DNA from a sample, that organism is present. Used to identify microbes quickly, even without culturing."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Enterotube II",
+    "a": "A rapid multi-test identification tube with several compartments, each holding a different biochemical medium (sugar fermentations, H2S, indole, urea, citrate, etc.).\nOne inoculation tests many reactions at once; the positive results are added into a numeric code that is looked up to identify gram-negative enteric bacteria (Enterobacteriaceae)."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "What is nucleic acid (DNA–DNA) hybridization?",
+    "a": "Double-stranded DNA from two organisms is heated to separate (denature) the strands, then the single strands are mixed and cooled.\nWhere the sequences are complementary, strands from the two organisms base-pair to form hybrid double strands."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "What do nucleic acid hybridization experiments tell us about DNA sequences?",
+    "a": "How SIMILAR the base sequences of two organisms are: the more hybridization (base pairing) between their strands, the more similar the sequences and the more closely related the organisms.\nBacteria with ≥70% hybridization are generally considered the same species. (Basis of DNA probes, Southern blots, DNA chips.)"
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Definition of a BACTERIAL species",
+    "a": "A population of cells with similar characteristics (bacteria reproduce asexually, so the interbreeding definition can't be used).\nMembers are often near-identical; subgroups are called strains (cells descended from a single cell). DNA hybridization ≥70% is a common criterion."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Definition of a EUKARYOTIC species",
+    "a": "A group of closely related organisms that can interbreed with one another (and produce fertile offspring), but not with other species."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Definition of a VIRAL species",
+    "a": "A population of viruses with similar characteristics (morphology, genes, enzymes) that occupies a particular ecological niche (host / host cell type)."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "What do biochemical tests tell us about an organism?",
+    "a": "They show which ENZYMES the organism has, i.e., its metabolic abilities (which sugars it ferments, whether it makes H2S, catalase, urease, uses citrate, etc.).\nThis biochemical profile is used to identify the organism (e.g., Enterotube, API strips) and distinguish closely related bacteria that look alike."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "How do you read a phylogenetic tree to tell which organisms are most closely related?",
+    "a": "Trace the branches back to the point (node) where they join. Organisms that share the MOST RECENT common ancestor (the node closest to the tips) are the most closely related.\nDo not judge by how close the names sit side-by-side; branches can rotate around a node without changing relationships."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "On the universal (3-domain) tree, which two domains are most closely related?",
+    "a": "Archaea and Eukarya share a more recent common ancestor with each other than either does with Bacteria.\nSo Archaea are more closely related to eukaryotes than to Bacteria."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "What are the three domains and who proposed them?",
+    "a": "Bacteria, Archaea, Eukarya (Carl Woese, 1978), based on rRNA sequences, membrane lipid structure, and antibiotic sensitivity.\nEukarya includes protists, fungi, plants, animals."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Taxonomic hierarchy (largest to smallest)",
+    "a": "Domain → Kingdom → Phylum (Division) → Class → Order → Family → Genus → Species.\nMnemonic: Dear King Philip Came Over For Good Soup."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "What is a strain?",
+    "a": "A genetically different cell line within a species; cells descended from a single cell (e.g., E. coli O157:H7)."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "Western blotting (for identification)",
+    "a": "Proteins from a microbe are separated by electrophoresis, transferred to a membrane, and probed with labeled antibodies; a band shows the antibody (or antigen) is present. Used to confirm HIV and Lyme disease."
+  },
+  {
+    "sec": "1 · Ch 10 Classification",
+    "q": "What is Bergey's Manual?",
+    "a": "The standard reference for classifying (Bergey's Manual of Systematic Bacteriology) and identifying (Bergey's Manual of Determinative Bacteriology) bacteria."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "What are the Proteobacteria? Name the 5 classes.",
+    "a": "The largest group of gram-negative bacteria (very diverse; named for the shape-changing god Proteus).\nClasses: Alpha, Beta, Gamma, Delta, Epsilon proteobacteria."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Alphaproteobacteria: key genera",
+    "a": "Rickettsia, Ehrlichia, Brucella, Bartonella, Wolbachia, Rhizobium, Agrobacterium, Nitrobacter, Acetobacter/Gluconobacter, Caulobacter, Hyphomicrobium.\nMany grow on low nutrients; some fix nitrogen; several are intracellular pathogens."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Betaproteobacteria: key genera",
+    "a": "Neisseria, Bordetella, Burkholderia, Nitrosomonas, Thiobacillus, Spirillum, Zoogloea, Sphaerotilus."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Gammaproteobacteria: key genera",
+    "a": "Pseudomonas, Legionella, Coxiella, Vibrio, Francisella, Beggiatoa, Moraxella, Acinetobacter, the enterics (Escherichia, Salmonella, Shigella, Klebsiella, Serratia, Proteus, Yersinia, Enterobacter) and Pasteurellales (Pasteurella, Haemophilus).\nLargest class."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Deltaproteobacteria: key genera",
+    "a": "Bdellovibrio (preys on other bacteria), Desulfovibrio (sulfate reducer), Myxococcus (myxobacteria, fruiting bodies)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Epsilonproteobacteria: key genera",
+    "a": "Campylobacter and Helicobacter: slender, curved/helical gram-negative rods, microaerophilic."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Low G+C vs high G+C gram-positive bacteria",
+    "a": "Low G+C (Firmicutes): Clostridium, Bacillus, Staphylococcus, Streptococcus, Enterococcus, Listeria, Lactobacillus; plus Mycoplasma (Tenericutes, no cell wall).\nHigh G+C (Actinobacteria): Mycobacterium, Corynebacterium, Cutibacterium (Propionibacterium), Streptomyces, Actinomyces, Nocardia, Gardnerella, Frankia."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Rickettsia",
+    "a": "Alphaproteobacteria. Obligate intracellular gram-negative rods spread by arthropods.\nR. prowazekii = epidemic typhus (lice); R. typhi = endemic murine typhus (fleas); R. rickettsii = Rocky Mountain spotted fever (ticks)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Ehrlichia",
+    "a": "Alphaproteobacteria (Rickettsiales). Obligate intracellular, tick-borne; ehrlichiosis (infects white blood cells)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Brucella",
+    "a": "Alphaproteobacteria. Small nonmotile coccobacilli; survive inside phagocytes; brucellosis (undulant fever) from infected animals / unpasteurized milk."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Bartonella",
+    "a": "Alphaproteobacteria. B. henselae causes cat-scratch disease."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Wolbachia",
+    "a": "Alphaproteobacteria. Lives inside insect cells (most common bacterium in insects); manipulates host reproduction; being used to block dengue/Zika spread by mosquitoes."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Rhizobium (and Bradyrhizobium)",
+    "a": "Alphaproteobacteria. Nitrogen-fixing bacteria that live in root nodules of legumes (peas, beans): mutualism."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Agrobacterium",
+    "a": "Alphaproteobacteria. Plant pathogen causing crown gall; its Ti plasmid is used to genetically engineer plants."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Nitrobacter",
+    "a": "Alphaproteobacteria. Nitrifying chemoautotroph: oxidizes nitrite (NO2−) to nitrate (NO3−)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Acetobacter and Gluconobacter",
+    "a": "Alphaproteobacteria. Oxidize ethanol to acetic acid: used to make vinegar."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Caulobacter and Hyphomicrobium",
+    "a": "Alphaproteobacteria. Prosthecate (appendaged) bacteria in low-nutrient water: Caulobacter has a stalk; Hyphomicrobium reproduces by budding."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Neisseria",
+    "a": "Betaproteobacteria. Aerobic gram-negative diplococci.\nN. gonorrhoeae = gonorrhea; N. meningitidis = meningococcal meningitis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Bordetella",
+    "a": "Betaproteobacteria. Nonmotile gram-negative rod; B. pertussis causes pertussis (whooping cough)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Burkholderia",
+    "a": "Betaproteobacteria (formerly in Pseudomonas). B. cepacia: lung infections in cystic fibrosis, can grow in disinfectants; B. pseudomallei: melioidosis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Nitrosomonas",
+    "a": "Betaproteobacteria. Nitrifying chemoautotroph: oxidizes ammonia (NH4+) to nitrite (NO2−)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Thiobacillus",
+    "a": "Betaproteobacteria. Chemoautotroph that oxidizes sulfur compounds (H2S, S) to sulfate/sulfuric acid."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Spirillum",
+    "a": "Betaproteobacteria. Large, aerobic, rigid helical bacteria with polar flagella in fresh water (S. minus: rat-bite fever)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Zoogloea and Sphaerotilus",
+    "a": "Betaproteobacteria. Zoogloea forms slimy flocs important in aerobic sewage treatment; Sphaerotilus is a sheathed bacterium that causes bulking in sewage/polluted water."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Pseudomonas",
+    "a": "Gammaproteobacteria. Aerobic gram-negative rods with polar flagella; very nutritionally versatile; resistant to many antibiotics and disinfectants.\nP. aeruginosa: opportunistic/nosocomial infections (burns, UTIs, cystic fibrosis lungs); blue-green pigment (pyocyanin)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Legionella",
+    "a": "Gammaproteobacteria. L. pneumophila: Legionnaires' disease (pneumonia) from inhaled aerosols of water (cooling towers, air conditioners, hot tubs)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Coxiella",
+    "a": "Gammaproteobacteria. C. burnetii: obligate intracellular; Q fever; forms resistant spore-like bodies; spread by aerosols from livestock / raw milk."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Vibrio",
+    "a": "Gammaproteobacteria. Slightly curved (comma-shaped) gram-negative rods in water.\nV. cholerae = cholera (profuse watery diarrhea); V. parahaemolyticus = gastroenteritis from raw shellfish."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Enterobacteriales (enterics): general features",
+    "a": "Gammaproteobacteria. Facultatively anaerobic gram-negative rods found in the intestinal tract; peritrichous flagella (if motile); ferment glucose; identified by biochemical tests (Enterotube).\nE.g., Escherichia, Salmonella, Shigella, Klebsiella, Serratia, Proteus, Yersinia, Enterobacter, Erwinia."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Escherichia coli",
+    "a": "Gammaproteobacteria (enteric). Common normal intestinal bacterium; indicator of fecal contamination of water/food.\nSome strains pathogenic: UTIs, traveler's diarrhea, O157:H7 hemorrhagic colitis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Salmonella",
+    "a": "Gammaproteobacteria (enteric). Almost all are pathogenic: salmonellosis (food poisoning from poultry/eggs), typhoid fever (S. Typhi)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Shigella",
+    "a": "Gammaproteobacteria (enteric). Bacillary dysentery (shigellosis); found only in humans."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Klebsiella",
+    "a": "Gammaproteobacteria (enteric). K. pneumoniae: pneumonia and nosocomial infections; prominent capsule; some fix nitrogen."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Serratia",
+    "a": "Gammaproteobacteria (enteric). S. marcescens: red pigment; nosocomial infections (catheters, respiratory/urinary tracts)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Proteus",
+    "a": "Gammaproteobacteria (enteric). Very motile: swarming growth (concentric rings on agar); urinary tract and wound infections."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Yersinia",
+    "a": "Gammaproteobacteria (enteric). Y. pestis: plague (Black Death); transmitted by rat fleas."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Enterobacter and Erwinia",
+    "a": "Gammaproteobacteria (enterics). Enterobacter: UTIs and nosocomial infections. Erwinia: plant pathogen causing soft rot."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Haemophilus",
+    "a": "Gammaproteobacteria (Pasteurellales). Requires blood factors X (heme) and V (NAD) to grow (blood-loving).\nH. influenzae: meningitis, ear infections, epiglottitis, pneumonia (Hib vaccine)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Pasteurella",
+    "a": "Gammaproteobacteria (Pasteurellales). P. multocida: infections from dog and cat bites; pneumonia in animals."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Francisella",
+    "a": "Gammaproteobacteria. F. tularensis: tularemia (rabbit fever)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Beggiatoa",
+    "a": "Gammaproteobacteria. Gliding filamentous bacterium; oxidizes H2S and stores sulfur granules."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Moraxella and Acinetobacter",
+    "a": "Gammaproteobacteria. Moraxella catarrhalis: ear infections, conjunctivitis. Acinetobacter: multidrug-resistant nosocomial infections."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Bdellovibrio",
+    "a": "Deltaproteobacteria. Predatory: attacks and invades other gram-negative bacteria, multiplying in their periplasm."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Desulfovibrio",
+    "a": "Deltaproteobacteria. Anaerobic sulfate-reducing bacterium: uses sulfate as final electron acceptor (anaerobic respiration), releasing H2S; important in the sulfur cycle."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Myxococcus (myxobacteria)",
+    "a": "Deltaproteobacteria. Gliding bacteria that aggregate when nutrients run low to form multicellular fruiting bodies containing myxospores."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Campylobacter",
+    "a": "Epsilonproteobacteria. Microaerophilic, vibrioid (curved) gram-negative rod with one polar flagellum.\nC. jejuni: leading cause of foodborne diarrhea (poultry); linked to Guillain-Barré syndrome."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Helicobacter",
+    "a": "Epsilonproteobacteria. Microaerophilic helical rod with multiple flagella; makes urease to survive stomach acid.\nH. pylori: peptic (stomach) ulcers and stomach cancer."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Cyanobacteria",
+    "a": "Gram-negative, non-proteobacteria. Oxygenic photosynthesis (chlorophyll a, like plants); many fix nitrogen in heterocysts (e.g., Anabaena).\nThought to be the ancestors of chloroplasts; cause water blooms."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Purple and green sulfur bacteria",
+    "a": "Anoxygenic photosynthetic bacteria: use H2S (not H2O) as electron donor, so they do NOT produce O2 (e.g., Chromatium, Chlorobium)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Chlamydia",
+    "a": "Phylum Chlamydiae (gram-negative). Obligate intracellular with a unique life cycle: infectious elementary body → replicating reticulate body.\nC. trachomatis: trachoma (blindness) and the most common bacterial STI; Chlamydophila psittaci: psittacosis (birds); C. pneumoniae: pneumonia."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Spirochetes: general features",
+    "a": "Gram-negative, coiled/helical bacteria that move with axial filaments (endoflagella) in the periplasm (corkscrew motion).\nTreponema, Borrelia, Leptospira."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Treponema",
+    "a": "Spirochete. T. pallidum causes syphilis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Borrelia",
+    "a": "Spirochete. B. burgdorferi: Lyme disease (ticks); other Borrelia: relapsing fever (ticks, lice)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Leptospira",
+    "a": "Spirochete. Leptospirosis, spread by water contaminated with infected animal urine."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Bacteroides and Fusobacterium",
+    "a": "Bacteroidetes / Fusobacteria: obligately anaerobic gram-negative rods.\nBacteroides: most common bacteria in the human intestine; peritonitis after abdominal wounds. Fusobacterium: gum disease, dental abscesses."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Deinococcus",
+    "a": "Deinococcus-Thermus phylum. D. radiodurans: extremely resistant to radiation (repairs its DNA); stains gram-positive."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Clostridium",
+    "a": "Firmicutes (low G+C gram+). Obligately anaerobic, endospore-forming rods.\nC. tetani = tetanus; C. botulinum = botulism; C. perfringens = gas gangrene & food poisoning; C. (Clostridioides) difficile = antibiotic-associated diarrhea."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Bacillus",
+    "a": "Firmicutes (low G+C gram+). Aerobic/facultative endospore-forming rods.\nB. anthracis = anthrax; B. thuringiensis (Bt) = insecticide toxin; B. cereus = food poisoning (rice)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Staphylococcus",
+    "a": "Firmicutes (low G+C gram+). Cocci in grape-like clusters; facultative anaerobes; catalase +; tolerate high salt.\nS. aureus: coagulase +, golden colonies, many toxins; boils, wound infections, food poisoning, toxic shock syndrome, MRSA. S. epidermidis: skin normal microbiota."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Streptococcus",
+    "a": "Firmicutes (low G+C gram+). Cocci in chains; catalase −; aerotolerant (fermentative).\nS. pyogenes (group A, beta-hemolytic): strep throat, scarlet fever, rheumatic fever, necrotizing fasciitis. S. pneumoniae (alpha-hemolytic diplococci, capsule): pneumonia, meningitis. S. mutans: dental caries."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Enterococcus",
+    "a": "Firmicutes (low G+C gram+). E. faecalis / E. faecium: intestinal cocci; nosocomial infections; VRE (vancomycin-resistant)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Listeria",
+    "a": "Firmicutes (low G+C gram+ rod). L. monocytogenes: grows at refrigerator temperatures; lives inside phagocytes and spreads cell-to-cell; listeriosis from deli meats/soft cheese; dangerous to pregnant women (stillbirth)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Lactobacillus",
+    "a": "Firmicutes (low G+C gram+ rod). Lactic acid bacteria (aerotolerant); lower pH in the vagina and mouth (normal microbiota); used to make yogurt, sauerkraut, pickles."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Mycoplasma",
+    "a": "Tenericutes (low G+C, related to gram+). NO cell wall: pleomorphic, very small, sterols in membrane; resistant to penicillin; 'fried egg' colonies.\nM. pneumoniae: walking (primary atypical) pneumonia."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Mycobacterium",
+    "a": "Actinobacteria (high G+C gram+). Acid-fast rods (mycolic acid waxy wall); slow growing.\nM. tuberculosis = tuberculosis; M. leprae = leprosy (Hansen's disease)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Corynebacterium",
+    "a": "Actinobacteria (high G+C gram+). Pleomorphic club-shaped rods with metachromatic granules (snapping division).\nC. diphtheriae = diphtheria (toxin gene from a lysogenic phage)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Cutibacterium (Propionibacterium)",
+    "a": "Actinobacteria (high G+C gram+). Make propionic acid: holes/flavor in Swiss cheese; C. acnes involved in acne."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Streptomyces",
+    "a": "Actinobacteria (high G+C gram+). Soil bacteria that form branching filaments and conidiospores; earthy odor (geosmin).\nProduce most commercial antibiotics (streptomycin, tetracycline, etc.)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Actinomyces and Nocardia",
+    "a": "Actinobacteria (high G+C gram+ filamentous). Actinomyces israelii: actinomycosis (anaerobic; mouth/jaw). Nocardia: partially acid-fast; lung infections, mycetoma."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Gardnerella and Frankia",
+    "a": "Actinobacteria (high G+C). Gardnerella vaginalis: bacterial vaginosis (gram-variable). Frankia: nitrogen-fixing nodules on alder trees."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria",
+    "q": "Archaea: main groups and examples",
+    "a": "Extreme halophiles (Halobacterium; bacteriorhodopsin), hyperthermophiles (Sulfolobus, Pyrodictium), methanogens (Methanobacterium: strict anaerobes that make methane in sewage, swamps, cow rumens).\nNo peptidoglycan; unique membrane lipids; none known to cause disease."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Thallus",
+    "a": "The vegetative body of a fungus or alga.\nIn molds it is made of hyphae (a mass = mycelium); in algae it lacks true roots, stems, and leaves."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Trophozoite",
+    "a": "The feeding, growing (vegetative), usually motile stage of a protozoan. (Contrast: cyst = resting, protective stage.) In Plasmodium, the ring stage inside red blood cells."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Merozoite",
+    "a": "Plasmodium stage produced by schizogony (asexual multiple fission) in liver cells and red blood cells; merozoites are released and infect new red blood cells."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Sporozoite",
+    "a": "The infective stage of Plasmodium that develops in the mosquito, collects in its salivary glands, and is injected into a human by the mosquito bite; travels to the liver."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Gametocyte",
+    "a": "Male and female sexual forms of Plasmodium that develop from merozoites inside red blood cells; taken up by a mosquito, where they form gametes that fuse (sexual reproduction)."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Apicomplexa",
+    "a": "Protozoa that are nonmotile in the mature form and are obligate intracellular parasites; they have an apical complex of organelles that lets them penetrate host cells. Complex life cycles with more than one host.\nE.g., Plasmodium (malaria), Toxoplasma, Cryptosporidium, Babesia, Cyclospora."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Dinoflagellates",
+    "a": "Unicellular algae with two flagella and cellulose in the plasma membrane (plankton).\nSome make neurotoxins: red tides → paralytic shellfish poisoning (Alexandrium); ciguatera from fish (Gambierdiscus)."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Microsporidia",
+    "a": "Obligate intracellular parasites that lack mitochondria and microtubules; now classified as fungi.\nCause chronic diarrhea and eye infections (keratoconjunctivitis), mostly in AIDS/immunocompromised patients."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Diatoms",
+    "a": "Unicellular or filamentous algae with two-part cell walls of pectin and silica (fit like a Petri dish); store energy as oil. Accumulated walls = diatomaceous earth.\nSome (Pseudo-nitzschia) make domoic acid → amnesic shellfish poisoning."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Scientific nomenclature (binomial)",
+    "a": "Every organism gets two names: Genus (capitalized) + specific epithet (lowercase), both italicized or underlined, e.g., Plasmodium vivax, Saccharomyces cerevisiae."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Dimorphic fungus",
+    "a": "A fungus that can grow in two forms: mold (hyphae) at 25°C (environment) and yeast at 37°C (in the body).\nMany pathogenic fungi are dimorphic: Histoplasma, Blastomyces, Coccidioides, Sporothrix (Candida: yeast vs pseudohyphae)."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Basidiomycota",
+    "a": "Club fungi: sexual spores (basidiospores) are formed externally on a club-shaped base called a basidium. Include mushrooms; pathogen Cryptococcus neoformans."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Ascomycota",
+    "a": "Sac fungi: sexual spores (ascospores) form inside a sac (ascus); asexual conidiospores. Include molds and yeasts: Aspergillus, Penicillium, Saccharomyces, Histoplasma, Blastomyces, Claviceps, Pneumocystis."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Mucoromycota (formerly Zygomycota)",
+    "a": "Conjugation fungi: coenocytic (non-septate) hyphae; asexual sporangiospores and sexual zygospores. E.g., Rhizopus (bread mold), Mucor."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Definitive host",
+    "a": "The host in which the parasite reaches its ADULT (mature) stage and reproduces SEXUALLY."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Intermediate host",
+    "a": "The host that harbors the parasite's LARVAL / developmental stage (asexual stage or no sexual reproduction)."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Platyhelminthes",
+    "a": "Flatworms: dorsoventrally flattened; incomplete (or absent) digestive system; most are hermaphroditic (monoecious).\nClasses: trematodes (flukes, e.g., Schistosoma, liver flukes) and cestodes (tapeworms, e.g., Taenia, Echinococcus)."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Roundworm (Nematoda)",
+    "a": "Cylindrical, unsegmented worms tapered at both ends; COMPLETE digestive system (mouth to anus); most are dioecious (separate male and female; male smaller).\nE.g., pinworm (Enterobius), Ascaris, hookworms (Necator), Trichinella, Strongyloides, filarial worms."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Monoecious vs dioecious (helminths)",
+    "a": "Monoecious (hermaphroditic): one worm has both male and female organs (most flatworms).\nDioecious: separate male and female worms (most roundworms)."
+  },
+  {
+    "sec": "3 · Ch 12 Terms",
+    "q": "Cestode body parts: scolex and proglottids",
+    "a": "Scolex = head with suckers/hooks that attaches to the intestinal wall. Proglottids = body segments, each with male and female reproductive organs; mature ones at the end are full of eggs and break off into the feces. Tapeworms have no digestive system (absorb nutrients)."
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "What are the properties of fungi?",
+    "a": "• Eukaryotic, kingdom Fungi\n• Chemoheterotrophs: absorb nutrients (secrete digestive enzymes); no chlorophyll; many are decomposers (saprophytes)\n• Cell walls of chitin (and glucans); ergosterol in plasma membrane\n• Yeasts (unicellular) and molds (multicellular, hyphae → mycelium; septate or coenocytic)\n• Reproduce by asexual and sexual spores\n• Mostly aerobic (molds); yeasts facultatively anaerobic\n• Tolerate acidic pH (~5), high sugar/salt (osmotic pressure) and low moisture better than bacteria; grow on low nitrogen"
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "What are yeasts? What kingdom? What characteristics?",
+    "a": "Kingdom Fungi. Nonfilamentous, unicellular fungi, spherical/oval.\n• Reproduce asexually by budding (Saccharomyces) or fission (Schizosaccharomyces); buds that stay attached form pseudohyphae (Candida)\n• Facultative anaerobes: aerobic respiration with O2 (→ CO2 + H2O); ferment sugars without O2 (→ ethanol + CO2) — bread, beer, wine\n• Chitin cell wall, eukaryotic, chemoheterotrophic"
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "Fungal SEXUAL reproduction: the 3 steps in order",
+    "a": "1. Plasmogamy: a haploid nucleus from a donor (+) cell enters the cytoplasm of a recipient (−) cell.\n2. Karyogamy: the (+) and (−) nuclei fuse → a diploid zygote nucleus.\n3. Meiosis: the diploid nucleus produces haploid nuclei (sexual spores), some of which are genetic recombinants."
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "Fungal asexual spores",
+    "a": "Formed by mitosis on hyphae of one organism: conidiospores (chains, not enclosed — Penicillium, Aspergillus), sporangiospores (inside a sporangium — Rhizopus), arthroconidia (fragmented hyphae), blastoconidia (buds), chlamydoconidia (thick-walled)."
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "Septate vs coenocytic hyphae",
+    "a": "Septate hyphae have cross walls (septa) dividing them into cells. Coenocytic hyphae have no septa: one long cell with many nuclei (Rhizopus)."
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "Fungi vs bacteria (key differences)",
+    "a": "Fungi: eukaryotic, chitin walls (bacteria: peptidoglycan), ergosterol in membrane, larger, prefer pH ~5 (bacteria ~7), mostly aerobic, more tolerant of high osmotic pressure and low moisture, can use complex carbohydrates like lignin."
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "Types of mycoses (fungal infections) by depth",
+    "a": "Systemic (deep, often inhaled spores: histoplasmosis, coccidioidomycosis), subcutaneous (puncture wound: sporotrichosis), cutaneous (dermatophytes on keratin: ringworm/tinea), superficial (hair shafts), opportunistic (in weakened hosts: Candida, Aspergillus, Pneumocystis, Mucor)."
+  },
+  {
+    "sec": "4 · Ch 12 Fungi",
+    "q": "When comparing evolutionary relationships between organisms, what genetic sequence do we compare?",
+    "a": "Ribosomal RNA (rRNA) genes: the small-subunit rRNA (16S in prokaryotes, 18S in eukaryotes). All organisms have ribosomes, and rRNA changes slowly, so it is ideal for building phylogenetic trees."
+  },
+  {
+    "sec": "5 · Ch 12 Protozoa & Malaria",
+    "q": "What are the properties of protozoa?",
+    "a": "• Unicellular eukaryotes; chemoheterotrophs\n• Most are aerobic (some intestinal ones anaerobic)\n• No cell wall (some have a flexible pellicle)\n• Trophozoite = feeding stage; many form cysts (resistant resting stage that survives outside the host — important for transmission)\n• Move by flagella, cilia, or pseudopods (Apicomplexa nonmotile as adults)\n• Feed by phagocytosis/ingestion (cytostome) or absorption\n• Reproduce asexually (binary fission, budding, schizogony); some sexually (conjugation, gametocytes)"
+  },
+  {
+    "sec": "5 · Ch 12 Protozoa & Malaria",
+    "q": "Protozoa groups and examples",
+    "a": "Diplomonads: Giardia. Parabasalids: Trichomonas. Euglenozoa: Euglena, Trypanosoma, Leishmania. Amoebozoa: Entamoeba, Acanthamoeba. Heterolobosea: Naegleria. Apicomplexa: Plasmodium, Toxoplasma, Cryptosporidium. Ciliates: Balantidium, Paramecium."
+  },
+  {
+    "sec": "5 · Ch 12 Protozoa & Malaria",
+    "q": "What causes malaria and who are its hosts?",
+    "a": "Plasmodium (P. vivax, P. falciparum, P. malariae, P. ovale, P. knowlesi), an apicomplexan.\nDefinitive host: female Anopheles mosquito (sexual reproduction).\nIntermediate host: human (asexual reproduction)."
+  },
+  {
+    "sec": "5 · Ch 12 Protozoa & Malaria",
+    "q": "How are humans infected with malaria?",
+    "a": "By the bite of an infected female Anopheles mosquito, which injects sporozoites from its salivary glands into the blood. (Also rarely by blood transfusion, shared needles, or mother to fetus.)"
+  },
+  {
+    "sec": "5 · Ch 12 Protozoa & Malaria",
+    "q": "Describe the life cycle of malaria (Plasmodium).",
+    "a": "1. Infected female Anopheles mosquito bites a human and injects SPOROZOITES.\n2. Sporozoites go to the LIVER and undergo schizogony (asexual) → MEROZOITES.\n3. Merozoites enter RED BLOOD CELLS → trophozoite (ring stage) → schizogony → more merozoites; RBCs burst, releasing merozoites and toxins → cycles of chills and fever; new RBCs infected.\n4. Some merozoites become male and female GAMETOCYTES.\n5. A mosquito takes up gametocytes in a blood meal.\n6. In the mosquito gut, gametes fuse → zygote (SEXUAL reproduction) → oocyst → sporozoites move to the salivary glands, ready to infect the next human."
+  },
+  {
+    "sec": "5 · Ch 12 Protozoa & Malaria",
+    "q": "How can we prevent malaria? (know at least 3)",
+    "a": "• Insecticide-treated bed nets\n• Insect repellent (DEET), long sleeves, window screens; avoid outdoors at dusk/dawn\n• Eliminate standing water where mosquitoes breed; spray insecticides\n• Prophylactic antimalarial drugs when traveling (chloroquine, mefloquine, atovaquone-proguanil, doxycycline)\n• Malaria vaccine (RTS,S, R21) in endemic areas\n• Treat infected people to remove the gametocyte reservoir"
+  },
+  {
+    "sec": "5 · Ch 12 Protozoa & Malaria",
+    "q": "In the malaria life cycle, where does sexual vs asexual reproduction happen?",
+    "a": "Sexual: in the mosquito gut (gametes fuse → zygote) — mosquito is the definitive host.\nAsexual (schizogony): in human liver cells and red blood cells — human is the intermediate host."
+  },
+  {
+    "sec": "6 · Ch 12 Algae",
+    "q": "What are the characteristics of algae?",
+    "a": "• Eukaryotic photoautotrophs (chlorophyll a; produce O2)\n• Unicellular, filamentous, or multicellular (thallus without true roots, stems, leaves; holdfast, stipe, blades)\n• Mostly aquatic (fresh and salt water); base of aquatic food chains; produce much of Earth's O2\n• Cell walls usually cellulose (diatoms: silica/pectin)\n• Reproduce asexually and sexually\n• Classified by pigments, cell wall, and storage products"
+  },
+  {
+    "sec": "6 · Ch 12 Algae",
+    "q": "Which groups of algae can be potentially toxic?",
+    "a": "Dinoflagellates: neurotoxins → red tides, paralytic shellfish poisoning (Alexandrium), ciguatera (Gambierdiscus).\nDiatoms: domoic acid (Pseudo-nitzschia) → amnesic shellfish poisoning.\n(Also cyanobacteria blooms, but those are bacteria.)"
+  },
+  {
+    "sec": "6 · Ch 12 Algae",
+    "q": "Brown, red, and green algae",
+    "a": "Brown (Phaeophyta): kelp, algin used as a thickener.\nRed (Rhodophyta): grow deepest; agar and carrageenan.\nGreen (Chlorophyta): cellulose walls, store starch; ancestors of plants (e.g., Chlamydomonas, Volvox, Spirogyra)."
+  },
+  {
+    "sec": "6 · Ch 12 Algae",
+    "q": "Oomycotes (water molds)",
+    "a": "Fungus-like, but heterotrophic and with cellulose walls; now grouped with algae (stramenopiles). Phytophthora infestans caused the Irish potato blight."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "How are helminthic diseases usually transmitted to humans?",
+    "a": "Mostly by INGESTION of eggs or larvae (fecal-oral contamination of food/water/hands, or eating undercooked meat/fish containing larvae).\nSome larvae PENETRATE THE SKIN (hookworms, Strongyloides, Schistosoma); some are spread by arthropod bites (filarial worms by mosquitoes)."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "General characteristics of parasitic helminths",
+    "a": "Multicellular eukaryotic animals (worms). Adaptations for parasitism: reduced or no digestive system (absorb nutrients), reduced nervous system and locomotion, highly developed reproductive system producing huge numbers of eggs; often complex life cycles with intermediate hosts."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Tapeworm (Taenia) life cycle",
+    "a": "1. Adult tapeworm attaches by its scolex in the HUMAN small intestine (definitive host); proglottids produce eggs.\n2. Egg-filled proglottids pass out in human feces.\n3. Cattle (T. saginata) or pigs (T. solium) eat grass/food contaminated with the eggs (intermediate host).\n4. Larvae hatch, enter the blood, and encyst in muscle as CYSTICERCI.\n5. Humans eat undercooked infected beef/pork; the cysticercus attaches and grows into an adult worm."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Tapeworm: who are the hosts, and how do humans become infected?",
+    "a": "Definitive host: human (adult worm in intestine).\nIntermediate host: cattle (Taenia saginata) or pigs (T. solium).\nHumans are infected by eating undercooked beef/pork containing cysticerci (larvae).\n(T. solium eggs swallowed by a human can make the human an intermediate host → cysticercosis.)"
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "How can the tapeworm life cycle be interrupted?",
+    "a": "• Cook meat thoroughly (or freeze it) to kill cysticerci\n• Meat inspection\n• Proper sewage treatment/sanitation so animals don't eat feed contaminated with human feces\n• Treat infected people (antihelminthic drugs) to stop egg release"
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Tapeworm: which stages reproduce sexually vs asexually?",
+    "a": "SEXUAL: the adult worm in the definitive host (human intestine); each hermaphroditic proglottid makes eggs.\nASEXUAL / larval: the larval stage in the intermediate host (cysticercus in cattle/pig muscle; in Echinococcus the hydatid cyst buds asexually into many new larvae). The adult also adds new proglottids by budding from the neck."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Echinococcus granulosus: hosts",
+    "a": "Definitive host: dogs (and wolves/coyotes) — adult worm in intestine.\nIntermediate host: sheep, deer, or HUMANS (swallow eggs from dog feces) — larvae form hydatid cysts in liver/lungs/brain."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Scenario: Toxoplasma gondii reproduces sexually in a cat's intestine; humans are infected by oocysts in cat feces or by eating undercooked meat with cysts. Identify the hosts.",
+    "a": "Definitive host: cat (sexual reproduction).\nIntermediate hosts: humans, rodents, and other animals (asexual stages/tissue cysts)."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Scenario: Schistosoma adult worms mate in human blood vessels; eggs leave in feces/urine, hatch in water, and larvae develop in snails; free-swimming cercariae then penetrate human skin. Identify the hosts.",
+    "a": "Definitive host: human (adult worms reproduce sexually).\nIntermediate host: snail.\n(Infection by skin penetration in contaminated water.)"
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Rule for picking definitive vs intermediate host in any scenario",
+    "a": "Ask: where do the ADULTS live and mate / where does SEXUAL reproduction occur? → definitive host.\nWhere are only larvae / asexual stages? → intermediate host.\nMalaria is the trick: the MOSQUITO is the definitive host, humans are intermediate."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Trematodes (flukes)",
+    "a": "Flatworms with oral and ventral suckers; leaf-shaped. Usually two intermediate hosts, the first a snail. E.g., Schistosoma (blood fluke), Paragonimus (lung fluke), Clonorchis (liver fluke)."
+  },
+  {
+    "sec": "7 · Ch 12 Helminths & Hosts",
+    "q": "Examples of roundworms and how they infect",
+    "a": "Eggs ingested: pinworm (Enterobius), Ascaris. Larvae in meat: Trichinella (undercooked pork/game). Larvae penetrate skin: hookworms (Necator), Strongyloides. Mosquito-borne: filarial worms (Wuchereria — elephantiasis), heartworm (Dirofilaria) in dogs."
+  },
+  {
+    "sec": "8 · Ch 12 Arthropod Vectors",
+    "q": "How are arthropods (mosquitoes, lice, ticks, fleas) involved in the spread of disease?",
+    "a": "They act as VECTORS: they carry pathogens from one host to another, usually by biting.\n• Biological transmission: the pathogen multiplies or develops inside the arthropod, then is passed in a bite (or its feces) — mosquitoes (malaria, West Nile, dengue, Zika), ticks (Lyme), lice (typhus), fleas (plague).\n• Mechanical transmission: the pathogen is carried passively on the body (houseflies carrying Salmonella/Shigella on their feet).\nControl the vector → control the disease."
+  },
+  {
+    "sec": "8 · Ch 12 Arthropod Vectors",
+    "q": "Arthropod classes involved in disease",
+    "a": "Insecta (6 legs, 3 body parts): mosquitoes, lice, fleas, flies, kissing bugs.\nArachnida (8 legs, 2 body parts): ticks and mites.\nCrustacea: crabs/copepods (intermediate hosts for some worms)."
+  },
+  {
+    "sec": "8 · Ch 12 Arthropod Vectors",
+    "q": "Mosquito-borne diseases",
+    "a": "Anopheles: malaria (Plasmodium), filariasis. Aedes: dengue, yellow fever, Zika, chikungunya. Culex: West Nile virus, encephalitis."
+  },
+  {
+    "sec": "8 · Ch 12 Arthropod Vectors",
+    "q": "Tick-borne diseases",
+    "a": "Lyme disease (Borrelia burgdorferi), Rocky Mountain spotted fever (Rickettsia rickettsii), ehrlichiosis, relapsing fever (Borrelia), babesiosis, tularemia."
+  },
+  {
+    "sec": "8 · Ch 12 Arthropod Vectors",
+    "q": "Louse-borne and flea-borne diseases",
+    "a": "Lice: epidemic typhus (Rickettsia prowazekii), trench fever, relapsing fever.\nFleas: plague (Yersinia pestis), endemic murine typhus (Rickettsia typhi)."
+  },
+  {
+    "sec": "8 · Ch 12 Arthropod Vectors",
+    "q": "Other insect vectors: kissing bug, tsetse fly, sand fly",
+    "a": "Kissing bug (Triatoma): Chagas disease (Trypanosoma cruzi). Tsetse fly: African sleeping sickness (Trypanosoma brucei). Sand fly: leishmaniasis."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "What are the general properties of a virus?",
+    "a": "• Obligatory intracellular parasites (multiply only inside living host cells)\n• Contain DNA or RNA — never both\n• Genome surrounded by a protein coat (capsid); some have an envelope\n• No ribosomes, no ATP-generating system, no metabolism of their own — use the host's machinery\n• Very small (~20–1000 nm), pass through bacterial filters\n• Not cells; not affected by antibiotics\n• Specific host range"
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Why are viruses not considered 'alive'?",
+    "a": "They are not cells and cannot reproduce or carry out metabolism on their own: no ribosomes, no ATP production, no growth or division. Outside a host cell a virion is inert (like a chemical particle); they replicate only by taking over a living host cell."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "What are the structural components of a virus?",
+    "a": "• Nucleic acid genome: DNA or RNA (ss or ds; linear, circular, or segmented)\n• Capsid: protein coat made of subunits called capsomeres (capsid + genome = nucleocapsid)\n• Envelope (some): lipid/protein/carbohydrate layer taken from host membrane; enveloped vs nonenveloped (naked)\n• Spikes: glycoprotein projections for attachment (e.g., flu hemagglutinin)\n• Some carry enzymes (reverse transcriptase, RNA polymerase)\nShapes: helical, polyhedral (icosahedral), enveloped, complex (phage: head, tail sheath, tail fibers)"
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "What are the steps of viral infection and replication?",
+    "a": "1. ATTACHMENT (adsorption): viral attachment sites bind specific receptors on the host cell.\n2. PENETRATION/ENTRY: phages inject DNA; animal viruses enter by receptor-mediated endocytosis or by envelope fusion with the plasma membrane.\n3. UNCOATING: nucleic acid separates from the capsid (animal viruses).\n4. BIOSYNTHESIS: host machinery copies viral nucleic acid and makes viral proteins.\n5. MATURATION (assembly): nucleic acid and capsids assemble into new virions.\n6. RELEASE: by lysis (naked viruses, phages) or budding (enveloped viruses gain their envelope)."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Can a virus infect many species, or are viruses specific? Explain.",
+    "a": "Most viruses are SPECIFIC (narrow host range): they can infect only certain species, and often only certain cell types (tissue tropism).\nReason: attachment requires the virus's attachment proteins to bind a matching RECEPTOR on the host cell surface, and the host cell must also provide what the virus needs to replicate. E.g., HIV binds CD4 on helper T cells; phages infect only particular bacteria. A few (rabies, West Nile, influenza) have broader host ranges."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "What are the different ways we can culture viruses?",
+    "a": "• Bacteriophages: in bacteria — plaque method (phages + bacteria in agar; clear plaques) or broth cultures\n• Animal viruses: (1) living animals (e.g., mice); (2) embryonated (chick) eggs — injected into the membrane, amniotic/allantoic cavity, or yolk sac (flu vaccines); (3) cell cultures — primary, diploid (secondary), continuous; infection detected by cytopathic effect (CPE)\n• Plant viruses: plants or plant cell cultures"
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Describe the LYTIC cycle (e.g., T-even phage).",
+    "a": "1. Attachment: tail fibers bind receptors on the bacterial cell wall.\n2. Penetration: tail lysozyme weakens the wall; sheath contracts and the tail core injects phage DNA (capsid stays outside).\n3. Biosynthesis: host DNA is degraded; phage DNA directs synthesis of phage DNA and proteins using host ribosomes/enzymes.\n4. Maturation: heads, tails, DNA assemble into new phages.\n5. Release: phage lysozyme breaks the cell wall; the cell LYSES, releasing ~50–200 new phages.\nEnds in death of the host cell (virulent phage)."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Describe the LYSOGENIC cycle (e.g., phage lambda).",
+    "a": "1. Phage attaches and injects its DNA; the DNA circularizes.\n2. Instead of making new phages, the phage DNA INTEGRATES into the bacterial chromosome as a PROPHAGE (most phage genes repressed).\n3. Each time the bacterium divides, the prophage is copied and passed to daughter cells (the cell is lysogenic and stays alive).\n4. Induction (UV light, chemicals) can excise the prophage → it enters the LYTIC cycle and lyses the cell.\nTemperate phage."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "What are the results/consequences of lysogeny?",
+    "a": "• Lysogenic cells are immune to reinfection by the same phage\n• Phage conversion: the host gains new traits from prophage genes — e.g., toxins of Corynebacterium diphtheriae, Clostridium botulinum, Vibrio cholerae, Streptococcus pyogenes (erythrogenic toxin)\n• Specialized transduction (phage carries bacterial genes to a new cell)"
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Lytic vs lysogenic: key difference",
+    "a": "Lytic: phage immediately replicates and kills (lyses) the host.\nLysogenic: phage DNA integrates as a prophage and is replicated with the host chromosome without killing it, until induced to go lytic."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "+ strand (positive-sense) RNA virus",
+    "a": "Single-stranded RNA that acts directly as mRNA: host ribosomes translate it right away into viral proteins (including RNA-dependent RNA polymerase).\nE.g., poliovirus (picornaviruses), hepatitis A, coronaviruses, togaviruses."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "− strand (negative-sense) RNA virus",
+    "a": "Single-stranded RNA that is complementary to mRNA, so it cannot be translated directly. The virus carries its own RNA-dependent RNA polymerase to transcribe it into + strand mRNA.\nE.g., rabies, influenza, measles, mumps, Ebola."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Retrovirus",
+    "a": "A + strand RNA virus that carries REVERSE TRANSCRIPTASE, which copies its RNA into DNA; the DNA integrates into the host chromosome as a PROVIRUS and is transcribed by the host.\nE.g., HIV, HTLV (some cause cancer)."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Plaque",
+    "a": "A clear zone in a lawn of bacteria (or a cell monolayer) where viruses have lysed the cells. Each plaque arises from one virus, so counting plaques gives plaque-forming units (PFU) per mL."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Viroid",
+    "a": "A short, naked, single-stranded circular RNA with NO protein coat (smallest infectious agent); causes plant diseases (e.g., potato spindle tuber)."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Prion",
+    "a": "An infectious PROTEIN with no nucleic acid: a misfolded form of a normal brain protein (PrPSc) that converts normal PrP to the abnormal form.\nCauses transmissible spongiform encephalopathies: Creutzfeldt-Jakob disease, mad cow disease (BSE), scrapie (sheep), chronic wasting disease, kuru. Very resistant to heat and disinfectants."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Primary cell culture",
+    "a": "Cells taken directly from animal tissue (e.g., monkey kidney, chick embryo); they divide only a few times and then die out."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Secondary (diploid) cell culture",
+    "a": "Cells subcultured from a primary culture (often human embryonic cells, diploid cell lines); they can be kept for a limited number of generations (~50–100 divisions) before dying."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Continuous cell culture",
+    "a": "Transformed (cancer-like) cells that can be grown indefinitely, often with abnormal chromosome numbers. E.g., HeLa cells (from Henrietta Lacks' cervical cancer)."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Cytopathic effect (CPE)",
+    "a": "Visible damage that viral infection causes in cultured cells (cell rounding, lysis, inclusion bodies, syncytia/fused giant cells); used to detect virus growth."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Virion, capsomere, nucleocapsid, spikes",
+    "a": "Virion: complete, fully developed infectious viral particle.\nCapsomere: protein subunit of the capsid.\nNucleocapsid: nucleic acid + capsid.\nSpikes: carbohydrate-protein projections on an envelope used for attachment."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Latent vs persistent viral infections",
+    "a": "Latent: virus stays in host cells without producing disease for long periods, then reactivates (herpes simplex → cold sores; varicella-zoster → shingles).\nPersistent (chronic): virus is produced slowly over a long time (HIV, hepatitis B)."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Where do DNA vs RNA animal viruses usually replicate?",
+    "a": "Most DNA viruses replicate in the host NUCLEUS (using host enzymes); most RNA viruses replicate in the CYTOPLASM (using their own RNA-dependent RNA polymerase). Exceptions: poxviruses (DNA) in cytoplasm; retroviruses' DNA integrates in the nucleus."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "How do enveloped viruses get their envelope and leave the cell?",
+    "a": "By BUDDING: the nucleocapsid pushes through a host membrane (plasma, nuclear, or ER) that already contains viral proteins, wrapping itself in it. Budding usually does not kill the cell immediately."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Oncogenic viruses",
+    "a": "Viruses that can cause cancer by integrating into host DNA and transforming cells: DNA viruses (HPV, Epstein-Barr, hepatitis B) and retroviruses (HTLV-1)."
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Endosymbiotic theory: describe the overall process.",
+    "a": "Eukaryotic cells arose from prokaryotes living inside other prokaryotes:\n1. A large anaerobic host cell (archaeal-like) developed a nucleus as its plasma membrane folded inward around the chromosome.\n2. It engulfed small AEROBIC bacteria (proteobacteria) that were not digested; they lived symbiotically and became MITOCHONDRIA.\n3. Some cells later engulfed photosynthetic CYANOBACTERIA, which became CHLOROPLASTS (algae and plants).\n(Proposed by Lynn Margulis.)"
+  },
+  {
+    "sec": "9 · Ch 13 Viruses",
+    "q": "Which organelles are explained by the endosymbiotic theory, and what is the evidence?",
+    "a": "Mitochondria (from aerobic bacteria) and chloroplasts (from cyanobacteria).\nEvidence: they have their own circular DNA, 70S (prokaryotic) ribosomes, divide by binary fission, have double membranes, are bacterial-sized, have rRNA sequences similar to bacteria, and are sensitive to antibiotics that affect bacterial ribosomes."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Hypertonic solution",
+    "a": "Has a HIGHER solute concentration than inside the cell → water moves OUT of the cell → the cell shrinks (plasmolysis). Basis of preserving food with salt/sugar."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Hypotonic solution",
+    "a": "Has a LOWER solute concentration than inside the cell → water moves INTO the cell → the cell swells and may burst (osmotic lysis), unless a cell wall protects it."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Isotonic solution",
+    "a": "Equal solute concentration inside and outside the cell → no net movement of water."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Prokaryotic cell",
+    "a": "No nucleus (DNA in a nucleoid) and no membrane-bound organelles; usually one circular chromosome without histones; 70S ribosomes; peptidoglycan cell wall (Bacteria); binary fission. Bacteria and Archaea."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Eukaryotic cell",
+    "a": "True nucleus with a nuclear envelope; membrane-bound organelles (mitochondria, ER, Golgi, chloroplasts); multiple linear chromosomes with histones; 80S ribosomes; mitosis. Fungi, protozoa, algae, plants, animals."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Endospore",
+    "a": "A resting, extremely resistant dormant structure formed inside some gram-positive bacteria (Bacillus, Clostridium) when nutrients run out. Resists heat, drying, chemicals, radiation (dipicolinic acid, calcium); germinates back to a vegetative cell when conditions improve. Not a means of reproduction."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Peptidoglycan",
+    "a": "The polymer that makes up the bacterial cell wall: repeating disaccharides of N-acetylglucosamine (NAG) and N-acetylmuramic acid (NAM) cross-linked by short peptide chains.\nThick in gram-positive, thin in gram-negative; absent in Archaea; target of penicillin and lysozyme."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Penicillin",
+    "a": "The first antibiotic, produced by the mold Penicillium (discovered by Alexander Fleming, 1928). Inhibits peptidoglycan cell-wall synthesis (blocks cross-linking), so bacteria lyse; most effective against gram-positive bacteria. Doesn't harm human cells (no peptidoglycan)."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Facultative anaerobe",
+    "a": "Uses O2 for aerobic respiration when available, but can also grow without O2 by fermentation or anaerobic respiration (E. coli, Staphylococcus, yeast). Grows throughout a thioglycolate tube, most heavily at the top."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Obligate anaerobe",
+    "a": "Cannot use O2 and is harmed or killed by it (lacks enzymes like superoxide dismutase and catalase to neutralize toxic oxygen forms). E.g., Clostridium. Grows only at the bottom of a thioglycolate tube."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Obligate aerobe",
+    "a": "Requires O2 to live (aerobic respiration). E.g., Mycobacterium, Pseudomonas. Grows only at the top of a thioglycolate tube."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "How do strict (obligate) anaerobes obtain energy? (name the process)",
+    "a": "Without oxygen, by FERMENTATION (glycolysis + organic final electron acceptor, low ATP) or ANAEROBIC RESPIRATION (electron transport chain with an inorganic final electron acceptor other than O2, e.g., nitrate, sulfate, carbonate)."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Differences between DNA and RNA",
+    "a": "Sugar: DNA = deoxyribose; RNA = ribose.\nBases: DNA has thymine (A, T, G, C); RNA has uracil instead (A, U, G, C).\nStrands: DNA usually double-stranded helix; RNA usually single-stranded.\nRole: DNA stores genetic information; RNA (mRNA, tRNA, rRNA) carries it out in protein synthesis. DNA is more stable."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Ionic bond",
+    "a": "Attraction between oppositely charged ions formed when one atom transfers electrons to another (e.g., Na+ Cl− in NaCl). Strong when dry, weak in water."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Covalent bond",
+    "a": "Atoms SHARE pairs of electrons; strongest and most common bond in organisms (e.g., C–H, O–H). Can be nonpolar (equal sharing) or polar (unequal sharing)."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Hydrogen bond",
+    "a": "Weak attraction between a hydrogen atom covalently bonded to O or N and another electronegative atom (O or N). Holds water molecules together, DNA base pairs together, and helps shape proteins."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Simple stain",
+    "a": "A single basic dye (methylene blue, crystal violet, safranin) applied to a fixed smear to show the cell shape, size, and arrangement."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Gram stain",
+    "a": "Differential stain: crystal violet (primary) → iodine (mordant) → alcohol (decolorizer) → safranin (counterstain).\nGram-positive = PURPLE (thick peptidoglycan holds the crystal violet–iodine complex). Gram-negative = PINK/RED (thin peptidoglycan + outer membrane; alcohol removes the dye)."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Negative stain",
+    "a": "An acidic dye (nigrosin, India ink) colors the BACKGROUND, leaving cells clear/unstained. No heat fixing, so cells are not distorted; used to see capsules and true cell shape/size."
+  },
+  {
+    "sec": "10 · Old: Cells, Chem & Stains",
+    "q": "Biotechnology",
+    "a": "Using microorganisms, cells, or cell components to make useful products (e.g., insulin from recombinant E. coli, vaccines, enzymes, foods)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Innate immunity",
+    "a": "Defenses present at birth; nonspecific, rapid, no memory. Skin and mucous membranes, normal microbiota, phagocytes, inflammation, fever, complement, interferons, NK cells (recognize patterns via Toll-like receptors)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Adaptive immunity",
+    "a": "Specific defense against a particular antigen; slower on first exposure; has MEMORY (faster, stronger second response). Carried out by T cells (cellular) and B cells/antibodies (humoral)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Humoral immunity",
+    "a": "Adaptive immunity mediated by ANTIBODIES made by B cells (plasma cells) circulating in body fluids; defends mainly against extracellular pathogens and toxins."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Cellular (cell-mediated) immunity",
+    "a": "Adaptive immunity mediated by T CELLS (e.g., cytotoxic T cells directly kill infected/cancer cells; helper T cells coordinate); defends against intracellular pathogens, cancer cells, transplants."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Which immune cell recognizes MHC II, and which recognizes MHC I?",
+    "a": "MHC II → CD4+ HELPER T cells (TH). MHC II is on antigen-presenting cells (dendritic cells, macrophages, B cells) and shows exogenous antigens.\nMHC I → CD8+ CYTOTOXIC T cells (TC). MHC I is on all nucleated cells and shows endogenous antigens (e.g., viral proteins).\nTrick: 2 × 4 = 8 and 1 × 8 = 8."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Structure of an antibody",
+    "a": "Y-shaped monomer of 4 polypeptide chains: 2 identical HEAVY chains + 2 identical LIGHT chains, held together by disulfide bonds.\n• VARIABLE regions at the tips of the arms = 2 antigen-binding sites (Fab)\n• CONSTANT region / stem (Fc) determines the class (IgG, IgM, IgA, IgD, IgE) and binds complement/phagocytes\n• Hinge region lets arms move\nIgM = pentamer, secretory IgA = dimer."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Naturally vs artificially acquired immunity",
+    "a": "Naturally acquired: through normal life events (getting infected, or from mother).\nArtificially acquired: through deliberate medical intervention (vaccine or antibody injection)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Active vs passive immunity",
+    "a": "Active: YOUR immune system makes the antibodies/memory cells → long-lasting, takes time to develop.\nPassive: you RECEIVE pre-made antibodies from another source → immediate protection but temporary (weeks–months), no memory."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "The 4 types of acquired immunity (examples)",
+    "a": "Naturally acquired ACTIVE: recovering from an infection.\nNaturally acquired PASSIVE: antibodies from mother across the placenta (IgG) or in breast milk/colostrum (IgA).\nArtificially acquired ACTIVE: vaccination.\nArtificially acquired PASSIVE: injection of antibodies (antiserum, immune globulin, antitoxin, antivenom)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "What are the different ways someone can have antibodies to a pathogen in their blood?",
+    "a": "1. They were infected with the pathogen and made antibodies (natural active).\n2. They were vaccinated (artificial active).\n3. They received antibodies from their mother via the placenta or breast milk (natural passive).\n4. They were injected with antibodies — antiserum/immune globulin (artificial passive)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Herd immunity",
+    "a": "When most of a population is immune (by vaccination or past infection), the pathogen can't spread easily, which indirectly protects those who are not immune (infants, immunocompromised)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Hypersensitivity",
+    "a": "An exaggerated or inappropriate immune response to an antigen that damages the host (e.g., allergy).\nType I anaphylactic (IgE, hay fever, anaphylaxis), Type II cytotoxic (transfusion reactions), Type III immune complex, Type IV delayed cell-mediated (TB skin test, poison ivy)."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Direct ELISA",
+    "a": "Detects ANTIGEN in a sample: antibody coated on the well → add patient sample (antigen binds) → add enzyme-linked antibody against the antigen → add substrate → color change = antigen present. (e.g., drug tests)"
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Indirect ELISA",
+    "a": "Detects ANTIBODIES in patient serum: antigen coated on the well → add patient serum (antibodies bind) → add enzyme-linked anti-human-antibody (anti-HISG) → add substrate → color change = patient has antibodies. (e.g., HIV screening)"
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Complement fixation test",
+    "a": "Detects antibodies in patient serum: patient serum + antigen + complement; if antibodies are present, Ag–Ab complexes 'fix' (use up) the complement. Then indicator sheep RBCs + anti-sheep antibodies are added.\nNO lysis = positive (antibodies present); LYSIS = negative."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "Neutralization",
+    "a": "Antibodies bind a toxin or virus and block its harmful effect (e.g., stop a virus from attaching to cells). Neutralization tests use this to detect antitoxins/antiviral antibodies."
+  },
+  {
+    "sec": "11 · Old: Immunity & Tests",
+    "q": "What is the relationship between drugs for a transplant patient and immunosuppression?",
+    "a": "Transplant patients take IMMUNOSUPPRESSIVE drugs (cyclosporine, tacrolimus, corticosteroids) to prevent their T cells from rejecting the foreign tissue (different MHC/HLA).\nThese drugs suppress mainly cell-mediated immunity, so the patient is much more susceptible to infections (opportunistic pathogens: CMV, Pneumocystis, fungi) and some cancers."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Pathogen",
+    "a": "A disease-causing microorganism."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Transient microbiota",
+    "a": "Microbes present in/on the body for only days, weeks, or months, then disappear (vs. resident/normal microbiota that permanently colonize)."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Coagulase",
+    "a": "Bacterial enzyme (S. aureus) that clots (coagulates) fibrinogen in blood → fibrin clot that walls off and protects the bacteria from phagocytosis and host defenses."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Toxin",
+    "a": "A poisonous substance produced by a microorganism that contributes to its pathogenicity.\nExotoxins: proteins secreted mostly by gram-positive bacteria (very potent, specific). Endotoxins: lipid A of LPS in the gram-negative outer membrane (released when cells die → fever, shock)."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Nosocomial infection",
+    "a": "An infection acquired in a hospital or healthcare facility (healthcare-associated infection, HAI) that was not present when the patient was admitted."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Symptoms vs signs of disease",
+    "a": "Symptoms: SUBJECTIVE changes the patient feels (pain, nausea, fatigue, malaise).\nSigns: OBJECTIVE changes the clinician can observe/measure (fever, rash, swelling, lab results)."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "How do normal microbiota protect us from infection?",
+    "a": "MICROBIAL ANTAGONISM (competitive exclusion):\n• Compete with pathogens for nutrients and attachment sites\n• Produce substances harmful to invaders (bacteriocins, acids, H2O2)\n• Change the environment, e.g., pH (vaginal Lactobacillus keeps pH low)\n• Stimulate the immune system\nWhen normal microbiota are disrupted (e.g., antibiotics), pathogens like C. difficile or Candida can overgrow."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "How does washing your hands with antibacterial agents affect your normal microbiota?",
+    "a": "It kills/removes transient microbes BUT also many resident (normal) microbiota. That reduces microbial antagonism, so pathogens or opportunists can more easily colonize the skin, and it can select for resistant bacteria. (Plain soap mostly removes transients mechanically; residents in deeper layers repopulate.)"
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "What contributes to a pathogen's virulence (ability to cause disease)?",
+    "a": "• Adherence: adhesins on pili/fimbriae, glycocalyx, biofilms\n• Capsules and cell wall components (M protein, mycolic acid) that resist phagocytosis\n• Enzymes: coagulase, kinases, hyaluronidase, collagenase, IgA protease\n• Toxins (exotoxins, endotoxins)\n• Antigenic variation; survival inside phagocytes\n• Siderophores (steal iron)\n• Plasmids/lysogenic phages carrying virulence genes\n• Portal of entry and number of microbes (ID50)"
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "What contributes to a pathogen's invasiveness (ability to invade and spread)?",
+    "a": "• Adhesins to attach first\n• Invasins: rearrange host actin so the microbe enters cells (membrane ruffling — Salmonella); actin-based cell-to-cell spread (Listeria, Shigella)\n• Spreading enzymes: hyaluronidase (breaks down hyaluronic acid between cells), collagenase (breaks down collagen), kinases like streptokinase (dissolve blood clots)\n• Capsules, M protein → avoid phagocytosis\n• IgA proteases, antigenic variation → evade antibodies"
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "What can potentially cause a rise in (emerging) infectious disease?",
+    "a": "• Genetic recombination/mutation → new strains (e.g., new flu)\n• Widespread use of antibiotics and pesticides → resistance\n• Changes in climate/weather → vectors spread to new areas\n• Modern transportation/global travel\n• Ecological disasters, war, deforestation, expanding human settlement (contact with animals/vectors)\n• Animal control measures\n• Failure of public health measures (lapses in vaccination, poor sanitation)\n• More immunocompromised people (AIDS, transplants, chemotherapy, aging)"
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "What are the roles of microorganisms?",
+    "a": "• Decomposers: recycle nutrients (carbon, nitrogen, sulfur cycles); nitrogen fixation\n• Photosynthesis (algae, cyanobacteria) → much of Earth's O2; base of food chains\n• Normal microbiota: vitamins K and B12, digestion, protection from pathogens\n• Food production: bread, cheese, yogurt, beer, wine, vinegar\n• Bioremediation and sewage treatment\n• Biotechnology: insulin, vaccines, antibiotics, enzymes; Bt insecticide\n• Only a minority are pathogens"
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Opportunistic pathogen",
+    "a": "A microbe that normally doesn't cause disease but can when the host is weakened or the microbe gets into an unusual site (e.g., E. coli in the urinary tract, Candida in immunocompromised)."
+  },
+  {
+    "sec": "12 · Old: Disease & Microbiota",
+    "q": "Infectious disease vs communicable vs contagious",
+    "a": "Infectious: caused by a pathogen. Communicable: spreads from one host to another. Contagious: spreads easily and directly (measles, chickenpox). Noncommunicable: not spread between hosts (tetanus)."
+  },
+  {
+    "sec": "13 · Old: Dilution Problems",
+    "q": "Key formulas for dilution problems",
+    "a": "Dilution = sample volume ÷ (sample + diluent volume).\nC1V1 = C2V2.\nSerial dilutions: multiply the dilutions (1/10 × 1/10 = 1/100).\nCFU/mL = number of colonies ÷ (volume plated in mL × dilution)."
+  },
+  {
+    "sec": "13 · Old: Dilution Problems",
+    "q": "How do you make a 1:10 dilution with a 1 mL sample?",
+    "a": "Add 1 mL of sample to 9 mL of diluent (total 10 mL). 1/10 = 10^-1."
+  },
+  {
+    "sec": "13 · Old: Dilution Problems",
+    "q": "You transfer 1 mL into 9 mL, then 1 mL of that into 9 mL, then 1 mL into 9 mL again. What is the final dilution?",
+    "a": "1/10 × 1/10 × 1/10 = 1/1000 (10^-3)."
+  },
+  {
+    "sec": "13 · Old: Dilution Problems",
+    "q": "0.1 mL of a 1:100 dilution plated gives 120 colonies. How many CFU/mL in the original?",
+    "a": "120 ÷ (0.1 × 10^-2) = 120 ÷ 0.001 = 1.2 × 10^5 CFU/mL."
+  },
+  {
+    "sec": "13 · Old: Dilution Problems",
+    "q": "1 mL of a 10^-4 dilution plated gives 56 colonies. CFU/mL in the original?",
+    "a": "56 ÷ (1 × 10^-4) = 5.6 × 10^5 CFU/mL."
+  },
+  {
+    "sec": "13 · Old: Dilution Problems",
+    "q": "How much 10% stock do you need to make 100 mL of a 2% solution?",
+    "a": "C1V1 = C2V2 → 10% × V1 = 2% × 100 mL → V1 = 20 mL of stock + 80 mL water."
+  },
+  {
+    "sec": "13 · Old: Dilution Problems",
+    "q": "You add 2 mL of sample to 8 mL of water. What is the dilution?",
+    "a": "2 ÷ (2 + 8) = 2/10 = 1:5."
+  }
+]

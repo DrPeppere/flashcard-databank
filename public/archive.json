@@ -86,5 +86,13 @@
     "file": "decks/LabPracticalAddon3.json",
     "folder": "Lab Practical",
     "archived": "2026-12-02"
+  },
+  {
+    "name": "Final Exam: Full Version (232 cards)",
+    "subject": "Microbiology",
+    "doc": "FINAL",
+    "file": "decks/FinalExamFull.json",
+    "folder": "Final Exam",
+    "archived": "2026-12-09"
   }
 ]
