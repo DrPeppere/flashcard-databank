@@ -50,109 +50,274 @@
     "a": "Most recent shared branch point = most closely related.\n(Archaea are closer to Eukarya than to Bacteria.)"
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Proteobacteria: general traits",
+    "a": "Gram-negative, chemoheterotrophic; classified by rRNA.\nClasses: Alpha, Beta, Gamma, Delta, Epsilon."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Bartonella",
+    "a": "Alphaproteobacteria. B. henselae: cat-scratch disease (lives in cat RBCs; spread by cat saliva or fleas)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Brucella",
+    "a": "Alphaproteobacteria. Brucellosis; spread by unpasteurized milk; multiplies inside macrophages."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Ehrlichia",
+    "a": "Alphaproteobacteria. Obligate intracellular; tickborne ehrlichiosis; multiplies inside WBCs."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Rickettsia",
-    "a": "Alphaproteobacteria. Obligate intracellular; spread by arthropods (typhus, Rocky Mountain spotted fever)."
+    "a": "Alphaproteobacteria. Obligate intracellular; arthropod-borne spotted fevers.\nR. rickettsii: Rocky Mountain spotted fever (tick; rash on palms and soles)."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Caulobacter & Hyphomicrobium",
+    "a": "Alphaproteobacteria with prosthecae, found in lakes.\nCaulobacter: stalked. Hyphomicrobium: budding."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Nitrosomonas",
+    "a": "Nitrifying chemoautotroph: NH4 → NO2−.\n(On the alpha slide, but technically Betaproteobacteria.)"
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Nitrobacter",
+    "a": "Alphaproteobacteria. Nitrifying chemoautotroph: NO2− → NO3−."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Azospirillum",
+    "a": "Alphaproteobacteria. Nitrogen fixer that grows in soil using nutrients excreted by plants."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Rhizobium",
-    "a": "Alphaproteobacteria. Fixes nitrogen in legume root nodules."
+    "a": "Alphaproteobacteria. Nitrogen fixer; forms root nodules on legumes (beans, peas): symbiosis."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Wolbachia",
+    "a": "Alphaproteobacteria. Lives in insects (doesn't cause human disease)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Agrobacterium",
+    "a": "Alphaproteobacteria. Plant pathogen."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Acetobacter & Gluconobacter",
+    "a": "Alphaproteobacteria. Don't cause disease or fix nitrogen; make vinegar (ethanol → acetic acid)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Neisseria",
-    "a": "Betaproteobacteria. Gram− diplococci: gonorrhea, meningitis."
+    "a": "Betaproteobacteria. Pathogenic: N. gonorrhoeae (gonorrhea), N. meningitidis (meningitis)."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Sphaerotilus",
+    "a": "Betaproteobacteria. Forms protective sheaths; causes bulking in sewage treatment plants."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Bordetella",
-    "a": "Betaproteobacteria. Whooping cough (pertussis)."
+    "a": "Betaproteobacteria. B. pertussis: whooping cough; attaches to and damages ciliated cells in the trachea."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Burkholderia",
+    "a": "Betaproteobacteria. Nosocomial infection that presents as pneumonia."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Pseudomonas",
-    "a": "Gammaproteobacteria. Aerobic rod; opportunistic/hospital infections; drug resistant."
+    "a": "Gammaproteobacteria. Opportunistic pathogen; metabolically diverse; polar flagella."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Moraxella",
+    "a": "Gammaproteobacteria. Conjunctivitis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Legionella",
-    "a": "Gammaproteobacteria. Legionnaires' disease from water aerosols."
+    "a": "Gammaproteobacteria. Legionnaires' disease; found in streams, warm-water pipes, cooling towers."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Coxiella",
+    "a": "Gammaproteobacteria. Q fever, spread by aerosols or milk; endospore-like body makes it resistant."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Vibrio",
-    "a": "Gammaproteobacteria. Comma-shaped; cholera."
+    "a": "Gammaproteobacteria. Found in coastal water.\nV. cholerae: cholera. V. parahaemolyticus: gastroenteritis."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Escherichia coli",
-    "a": "Gammaproteobacteria (enteric). Normal gut bacterium; sign of fecal contamination."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Enterics (Enterobacterales)",
+    "a": "Gammaproteobacteria. Peritrichous flagella; facultative anaerobes.\nEnterobacter, Erwinia, Escherichia, Klebsiella, Proteus, Salmonella, Serratia, Shigella, Yersinia."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Salmonella",
-    "a": "Gammaproteobacteria (enteric). Food poisoning, typhoid fever."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Pasteurella",
+    "a": "Gammaproteobacteria. From dog and cat bites; pneumonia and septicemia."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Yersinia pestis",
-    "a": "Gammaproteobacteria (enteric). Plague, spread by fleas."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Haemophilus",
+    "a": "Gammaproteobacteria. Needs X (heme) and V (NAD) factors; meningitis in children, earaches."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Haemophilus influenzae",
-    "a": "Gammaproteobacteria. Needs blood factors X and V; meningitis, ear infections."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Francisella",
+    "a": "Gammaproteobacteria. Tularemia (rabbit fever); enters skin abrasions; grows in macrophages."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Campylobacter & Helicobacter",
-    "a": "Epsilonproteobacteria. Campylobacter: food diarrhea. H. pylori: stomach ulcers."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Desulfovibrio",
+    "a": "Deltaproteobacteria. Uses sulfate (SO4 2−) instead of O2 as final electron acceptor; sulfur cycle."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Chlamydia",
-    "a": "Obligate intracellular; elementary/reticulate bodies; common STI."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Campylobacter",
+    "a": "Epsilonproteobacteria. One polar flagellum; foodborne gastroenteritis."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Spirochetes (Treponema, Borrelia)",
-    "a": "Helical, axial filaments. Treponema = syphilis; Borrelia = Lyme disease."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Helicobacter",
+    "a": "Epsilonproteobacteria. Multiple flagella; peptic ulcers, stomach cancer."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Cyanobacteria",
-    "a": "Oxygenic photosynthesis; fix nitrogen; became chloroplasts."
+    "a": "Gram− nonproteobacteria. Oxygenic photosynthesis (blue-green); gliding; fix nitrogen in heterocysts."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Purple & green bacteria",
+    "a": "Anoxygenic photosynthesis.\nSulfur bacteria: use H2S, make sulfur instead of O2.\nNonsulfur bacteria: use organic compounds."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Chlamydia",
+    "a": "Gram− nonproteobacteria. Elementary body is the infectious form.\nC. trachomatis: trachoma (blindness), most common STD.\nC. pneumoniae: mild pneumonia. C. psittaci: psittacosis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Bacteroides",
+    "a": "Bacteroidetes. Anaerobic; mouth and large intestine; found in puncture wounds and surgery."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Cytophaga",
+    "a": "Bacteroidetes. Degrades cellulose and chitin in soil."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Fusobacterium",
+    "a": "Fusobacteriota. Spindle-shaped; mouth; dental disease and abscesses."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Clostridium",
-    "a": "Low G+C gram+. Anaerobic spore former: tetanus, botulism, gangrene, C. diff."
+    "a": "Firmicutes (low G+C gram+). Endospores; obligate anaerobe.\nC. tetani: tetanus. C. botulinum: botulism."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Bacillus",
-    "a": "Low G+C gram+. Aerobic spore former: anthrax; Bt insecticide."
+    "a": "Firmicutes (low G+C gram+). Endospore-forming rods.\nB. anthracis: anthrax. B. cereus: food poisoning."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
-    "q": "Staphylococcus vs Streptococcus",
-    "a": "Both low G+C gram+ cocci.\nStaph: clusters (S. aureus, MRSA).\nStrep: chains (strep throat, pneumonia)."
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Staphylococcus",
+    "a": "Firmicutes (low G+C gram+), Bacillales. The slide calls it endospore-producing cocci."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Lactobacillus",
+    "a": "Firmicutes, Lactobacillales (aerotolerant, no endospores). Pickles, yogurt."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Streptococcus",
+    "a": "Firmicutes, Lactobacillales. Causes the most diseases."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Enterococcus",
+    "a": "Firmicutes, Lactobacillales. Low O2, high nutrients; surgical wounds, urinary tract."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Listeria",
+    "a": "Firmicutes, Lactobacillales. Food contamination; grows at fridge temperatures; survives in phagocytes."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Mycoplasma",
-    "a": "No cell wall; walking pneumonia; penicillin doesn't work."
+    "a": "Firmicutes (low G+C). No cell wall; pleomorphic; smallest self-replicating organism; walking pneumonia."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Mycobacterium",
-    "a": "High G+C gram+. Acid-fast: tuberculosis, leprosy."
+    "a": "Actinobacteria (high G+C gram+). Acid-fast; no mycelia."
   },
   {
-    "sec": "2 · Ch 11 Bacteria (matching)",
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Corynebacterium",
+    "a": "Actinobacteria (high G+C gram+). Causes diphtheria."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Propionibacterium",
+    "a": "Actinobacteria (high G+C gram+). Makes propionic acid."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Gardnerella",
+    "a": "Actinobacteria (high G+C) that stains gram-negative."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Streptomyces",
-    "a": "High G+C gram+. Soil; makes most antibiotics."
+    "a": "Actinobacteria (high G+C gram+). Filaments with conidiospores; aerobic."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Actinomyces",
+    "a": "Actinobacteria (high G+C gram+). Filaments with conidiospores; anaerobic."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Nocardia",
+    "a": "Actinobacteria (high G+C gram+). Filaments, no conidiospores; acid-fast."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Frankia",
+    "a": "Actinobacteria (high G+C gram+). Filaments, no conidiospores; fixes nitrogen."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Pyrodictium & Sulfolobus",
+    "a": "Archaea: hyperthermophiles (extreme heat)."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Methanobacterium",
+    "a": "Archaea: methanogen; makes methane (CH4) from sludge in sewage treatment."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Halobacterium",
+    "a": "Archaea: extreme halophile (very salty)."
   },
   {
     "sec": "3 · Ch 12",
