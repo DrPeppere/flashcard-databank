@@ -401,13 +401,48 @@
   },
   {
     "sec": "7 · Old Material",
-    "q": "Hypertonic / hypotonic / isotonic",
-    "a": "Hypertonic: water leaves, cell shrinks.\nHypotonic: water enters, cell swells.\nIsotonic: no net change."
+    "q": "Hypertonic",
+    "a": "Higher solute outside the cell: water leaves, cell shrinks."
   },
   {
     "sec": "7 · Old Material",
-    "q": "Prokaryotic vs eukaryotic cell",
-    "a": "Prokaryotic: no nucleus or organelles.\nEukaryotic: nucleus and membrane organelles."
+    "q": "Hypotonic",
+    "a": "Lower solute outside the cell: water enters, cell swells/bursts."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Isotonic",
+    "a": "Equal solute: no net water movement."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Transient microbiota",
+    "a": "Microbes on the body only briefly (days to months)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Pathogen",
+    "a": "A disease-causing microorganism."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Coagulase",
+    "a": "Enzyme that clots blood, protecting bacteria (S. aureus)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Toxin",
+    "a": "Poison made by a microbe. Exotoxin: secreted protein. Endotoxin: lipid A of gram−."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Prokaryotic cell",
+    "a": "No nucleus or membrane organelles; 70S ribosomes; circular DNA."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Eukaryotic cell",
+    "a": "Has a nucleus and membrane organelles; 80S ribosomes."
   },
   {
     "sec": "7 · Old Material",
@@ -416,17 +451,142 @@
   },
   {
     "sec": "7 · Old Material",
-    "q": "Peptidoglycan & penicillin",
-    "a": "Peptidoglycan: bacterial cell wall material.\nPenicillin: blocks peptidoglycan synthesis."
+    "q": "Penicillin",
+    "a": "Antibiotic from Penicillium mold; blocks peptidoglycan cell wall synthesis."
   },
   {
     "sec": "7 · Old Material",
-    "q": "Obligate aerobe / obligate anaerobe / facultative anaerobe",
-    "a": "Obligate aerobe: needs O2.\nObligate anaerobe: killed by O2.\nFacultative: grows with or without O2."
+    "q": "Cellular immunity",
+    "a": "T cells; kill infected cells directly."
   },
   {
     "sec": "7 · Old Material",
-    "q": "How do strict anaerobes get energy?",
+    "q": "Humoral immunity",
+    "a": "B cells make antibodies in body fluids."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Biotechnology",
+    "a": "Using microbes or cells to make useful products (insulin, vaccines, food)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Facultative anaerobe",
+    "a": "Grows with or without O2 (uses O2 when present)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Obligate anaerobe",
+    "a": "Killed by O2; grows only without it."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Obligate aerobe",
+    "a": "Requires O2 to grow."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Nosocomial infection",
+    "a": "Infection acquired in a hospital."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Direct ELISA",
+    "a": "Detects ANTIGEN in a sample."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Indirect ELISA",
+    "a": "Detects ANTIBODIES in patient serum (e.g., HIV test)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Complement fixation",
+    "a": "Tests for antibodies. No RBC lysis = positive (antibodies present)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Neutralization",
+    "a": "Antibodies block a toxin or virus so it can't harm cells."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Innate immunity",
+    "a": "Born with it; nonspecific, fast, no memory (skin, phagocytes, fever)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Adaptive immunity",
+    "a": "Specific to one antigen; slower at first; has memory (T and B cells)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Ionic bond",
+    "a": "Electrons transferred; opposite charges attract (NaCl)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Covalent bond",
+    "a": "Electrons shared; strongest bond."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Hydrogen bond",
+    "a": "Weak attraction involving H (holds water molecules and DNA strands together)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Hypersensitivity",
+    "a": "Immune overreaction that harms the body (allergy)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Herd immunity",
+    "a": "Most people immune, so disease can't spread and the rest are protected."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Peptidoglycan",
+    "a": "Bacterial cell wall material (NAG + NAM); thick in gram+."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Natural vs artificial, active vs passive immunity",
+    "a": "Natural active: infection\nNatural passive: mother (placenta, milk)\nArtificial active: vaccine\nArtificial passive: antibody shot"
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Negative stain",
+    "a": "Stains the background; cells stay clear (shows capsules)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Gram stain",
+    "a": "Gram+ = purple (thick wall). Gram− = pink (thin wall)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Simple stain",
+    "a": "One dye; shows shape and arrangement."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Symptoms vs signs",
+    "a": "Symptoms: felt by the patient (pain).\nSigns: measurable (fever, rash)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Antibody structure",
+    "a": "Y-shaped: 2 heavy + 2 light chains; antigen binds at the variable tips."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "How do normal microbiota protect from infection?",
+    "a": "Compete with pathogens for space and food; make acids and toxins (microbial antagonism)."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "How do strict anaerobes get energy? (name the process)",
     "a": "Fermentation (or anaerobic respiration). No oxygen."
   },
   {
@@ -436,88 +596,38 @@
   },
   {
     "sec": "7 · Old Material",
-    "q": "Ionic / covalent / hydrogen bond",
-    "a": "Ionic: electrons transferred.\nCovalent: electrons shared.\nHydrogen: weak attraction (water, DNA)."
+    "q": "Dilution problem: 0.1 mL of a 1:100 dilution gives 120 colonies. CFU/mL?",
+    "a": "Colonies ÷ (volume × dilution)\n120 ÷ (0.1 × 0.01) = 120,000 CFU/mL"
   },
   {
     "sec": "7 · Old Material",
-    "q": "Simple / Gram / negative stain",
-    "a": "Simple: one dye, shows shape.\nGram: + purple, − pink.\nNegative: stains background; cells clear."
+    "q": "Which cells recognize MHC II and MHC I?",
+    "a": "MHC II → CD4 helper T cells.\nMHC I → CD8 cytotoxic T cells."
   },
   {
     "sec": "7 · Old Material",
-    "q": "Innate vs adaptive immunity",
-    "a": "Innate: born with it, nonspecific, fast.\nAdaptive: specific, has memory."
+    "q": "What can cause a rise in infectious disease?",
+    "a": "New strains, antibiotic resistance, climate change, travel, war/deforestation, failed public health."
   },
   {
     "sec": "7 · Old Material",
-    "q": "Humoral vs cellular immunity",
-    "a": "Humoral: B cells/antibodies.\nCellular: T cells."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "MHC I vs MHC II",
-    "a": "MHC I → CD8 cytotoxic T cells.\nMHC II → CD4 helper T cells."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Antibody structure",
-    "a": "Y-shaped: 2 heavy + 2 light chains; antigen binds at the variable tips."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Active vs passive, natural vs artificial",
-    "a": "Natural active: infection\nNatural passive: mother\nArtificial active: vaccine\nArtificial passive: antibody shot"
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Herd immunity / hypersensitivity",
-    "a": "Herd immunity: most people immune, which protects the rest.\nHypersensitivity: overreaction of the immune system (allergy)."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Direct vs indirect ELISA",
-    "a": "Direct: detects antigen.\nIndirect: detects antibodies in patient serum."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Complement fixation / neutralization",
-    "a": "Complement fixation: no RBC lysis = antibodies present.\nNeutralization: antibodies block a toxin or virus."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Pathogen, transient microbiota, nosocomial",
-    "a": "Pathogen: causes disease.\nTransient: microbes there only briefly.\nNosocomial: hospital-acquired infection."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Coagulase and toxin",
-    "a": "Coagulase: enzyme that clots blood (S. aureus).\nToxin: poison made by a microbe."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Symptoms vs signs",
-    "a": "Symptoms: felt by the patient (pain).\nSigns: measurable (fever, rash)."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "How do normal microbiota protect us?",
-    "a": "Compete with pathogens for space and food; make acids and toxins (microbial antagonism)."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Antibacterial handwashing and normal microbiota",
+    "q": "How does antibacterial handwashing affect normal microbiota?",
     "a": "Kills good normal microbiota too, so pathogens can move in."
   },
   {
     "sec": "7 · Old Material",
-    "q": "Virulence and invasiveness factors",
-    "a": "Virulence: capsules, toxins, adhesins, enzymes.\nInvasiveness: hyaluronidase, collagenase, kinases (help spread)."
+    "q": "What contributes to virulence?",
+    "a": "Adhesins, capsules, toxins, enzymes; avoiding the immune system."
   },
   {
     "sec": "7 · Old Material",
-    "q": "Why infectious diseases rise",
-    "a": "New strains, antibiotic resistance, climate change, travel, war/deforestation, failed public health."
+    "q": "What contributes to invasiveness?",
+    "a": "Enzymes that help spread: hyaluronidase, collagenase, kinases. Capsules help evade phagocytes."
+  },
+  {
+    "sec": "7 · Old Material",
+    "q": "Ways to have antibodies to a pathogen in your blood",
+    "a": "Infection, vaccine, from mother, or an antibody injection."
   },
   {
     "sec": "7 · Old Material",
@@ -528,10 +638,5 @@
     "sec": "7 · Old Material",
     "q": "Transplant drugs and immunosuppression",
     "a": "Drugs suppress the immune system to prevent rejection, so infections become more likely."
-  },
-  {
-    "sec": "7 · Old Material",
-    "q": "Dilution problem: 0.1 mL of a 1:100 dilution gives 120 colonies. CFU/mL?",
-    "a": "Colonies ÷ (volume × dilution)\n120 ÷ (0.1 × 0.01) = 120,000 CFU/mL"
   }
 ]
