@@ -1,15 +1,5 @@
 [
   {
-    "sec": "0 · Exam Format",
-    "q": "Final exam: when, where, what to bring?",
-    "a": "Thursday, Dec 10, 8:00–10:00 am, normal classroom (2 hours).\nBring: scantron (same kind as before), something to write with, a non-phone calculator (optional; the one math problem is easy without one)."
-  },
-  {
-    "sec": "0 · Exam Format",
-    "q": "Final exam: what is the format?",
-    "a": "NEW material (Ch 10, 11, 12, 13): 30 multiple choice + 10 matching (Ch 11 bacteria) + 5 short answer (all 5 required, no extras).\nOLD material (past exams): 40 multiple choice, no short answer.\n+ 3 extra credit questions (up to 6 points).\n= A midterm plus 40 extra multiple choice."
-  },
-  {
     "sec": "1 · Ch 10 Classification",
     "q": "Phage typing",
     "a": "Identifies bacterial species/strains by which bacteriophages can infect and lyse them.\nA bacterial lawn is exposed to different phages; clear areas (plaques) show which phages lyse that strain. Used to trace outbreak sources (e.g., Staphylococcus, Salmonella)."
