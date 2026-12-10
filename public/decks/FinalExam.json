@@ -91,6 +91,11 @@
   },
   {
     "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Nitrification: order of steps",
+    "a": "1. Ammonia (NH4)\n2. → Nitrite (NO2−), by Nitrosomonas\n3. → Nitrate (NO3−), by Nitrobacter"
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Azospirillum",
     "a": "Alphaproteobacteria. Nitrogen fixer that grows in soil using nutrients excreted by plants."
   },
@@ -98,6 +103,11 @@
     "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Rhizobium",
     "a": "Alphaproteobacteria. Nitrogen fixer; forms root nodules on legumes (beans, peas): symbiosis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Root nodule formation: order of steps",
+    "a": "1. Rhizobia attach to a root hair\n2. An infection thread forms; bacteria enter root cells\n3. Bacteria change into bacteroids; root cells enlarge\n4. Enlarged cells form a nodule"
   },
   {
     "sec": "2 · Ch 11 Bacteria (slides)",
@@ -208,6 +218,11 @@
     "sec": "2 · Ch 11 Bacteria (slides)",
     "q": "Chlamydia",
     "a": "Gram− nonproteobacteria. Elementary body is the infectious form.\nC. trachomatis: trachoma (blindness), most common STD.\nC. pneumoniae: mild pneumonia. C. psittaci: psittacosis."
+  },
+  {
+    "sec": "2 · Ch 11 Bacteria (slides)",
+    "q": "Chlamydia life cycle: order of steps",
+    "a": "1. Elementary body (infectious form) attaches to a host cell\n2. Host cell phagocytizes it into a vacuole\n3. It reorganizes into a reticulate body\n4. Reticulate body divides many times\n5. Reticulate bodies turn back into elementary bodies\n6. Elementary bodies are released"
   },
   {
     "sec": "2 · Ch 11 Bacteria (slides)",
@@ -346,6 +361,11 @@
   },
   {
     "sec": "3 · Ch 12",
+    "q": "Malaria stages: order",
+    "a": "In human:\n1. Sporozoite (injected by mosquito) → liver\n2. Merozoites (made in liver) → enter RBCs\n3. Trophozoite (ring stage) in RBC → more merozoites; RBCs burst\n4. Some become gametocytes\nIn mosquito:\n5. Gametes fuse → zygote → oocyst\n6. Sporozoites move to salivary glands"
+  },
+  {
+    "sec": "3 · Ch 12",
     "q": "Apicomplexa",
     "a": "Nonmotile intracellular parasites with an apical complex (Plasmodium, Toxoplasma)."
   },
@@ -451,6 +471,11 @@
   },
   {
     "sec": "3 · Ch 12",
+    "q": "Tapeworm life cycle: order of steps",
+    "a": "1. Adult worm in human intestine makes egg-filled proglottids\n2. Eggs pass out in human feces\n3. Cow/pig eats contaminated grass or feed\n4. Larvae hatch and form cysts (cysticerci) in muscle\n5. Human eats undercooked meat\n6. Cyst attaches (scolex) and grows into an adult worm"
+  },
+  {
+    "sec": "3 · Ch 12",
     "q": "Properties of protozoa",
     "a": "Unicellular eukaryotes, no cell wall, heterotrophs, motile; trophozoite (feeding) and cyst (resting) stages."
   },
@@ -506,6 +531,11 @@
   },
   {
     "sec": "4 · Ch 13",
+    "q": "Cell cultures: order",
+    "a": "1. Primary: straight from tissue, few divisions\n2. Secondary: subcultured from primary, limited divisions\n3. Continuous: transformed cells, divide forever"
+  },
+  {
+    "sec": "4 · Ch 13",
     "q": "Prion",
     "a": "Infectious misfolded protein, no nucleic acid (mad cow, CJD)."
   },
@@ -546,8 +576,23 @@
   },
   {
     "sec": "4 · Ch 13",
+    "q": "Lytic cycle: order of steps",
+    "a": "1. Attachment: tail fibers bind the bacterium\n2. Penetration: phage injects its DNA\n3. Biosynthesis: host makes phage DNA and proteins\n4. Maturation: new phages assembled\n5. Release: cell lyses (bursts), releasing new phages"
+  },
+  {
+    "sec": "4 · Ch 13",
+    "q": "Lysogenic cycle: order of steps",
+    "a": "1. Phage attaches and injects its DNA\n2. Phage DNA inserts into the bacterial chromosome (prophage)\n3. Prophage is copied every time the cell divides\n4. A trigger (UV, chemicals) cuts the prophage out\n5. Phage enters the lytic cycle and lyses the cell"
+  },
+  {
+    "sec": "4 · Ch 13",
     "q": "Endosymbiotic theory",
     "a": "A large cell engulfed bacteria that weren't digested:\naerobic bacteria → mitochondria\ncyanobacteria → chloroplasts\n(They have their own DNA and 70S ribosomes.)"
+  },
+  {
+    "sec": "4 · Ch 13",
+    "q": "Endosymbiotic theory: order of events",
+    "a": "1. Large anaerobic host cell forms a nucleus (membrane folds in)\n2. It engulfs aerobic bacteria, which aren't digested\n3. They become mitochondria\n4. Some cells later engulf cyanobacteria\n5. They become chloroplasts (algae, plants)"
   },
   {
     "sec": "5 · Old Material",
@@ -646,13 +691,28 @@
   },
   {
     "sec": "5 · Old Material",
+    "q": "Direct ELISA: order of steps",
+    "a": "1. Antibody coated in the well\n2. Add patient sample (antigen binds)\n3. Add enzyme-linked antibody\n4. Add substrate\n5. Color change = antigen present"
+  },
+  {
+    "sec": "5 · Old Material",
     "q": "Indirect ELISA",
     "a": "Detects ANTIBODIES in patient serum (e.g., HIV test)."
   },
   {
     "sec": "5 · Old Material",
+    "q": "Indirect ELISA: order of steps",
+    "a": "1. Antigen coated in the well\n2. Add patient serum (antibodies bind)\n3. Add enzyme-linked anti-human antibody\n4. Add substrate\n5. Color change = patient has antibodies"
+  },
+  {
+    "sec": "5 · Old Material",
     "q": "Complement fixation",
     "a": "Tests for antibodies. No RBC lysis = positive (antibodies present)."
+  },
+  {
+    "sec": "5 · Old Material",
+    "q": "Complement fixation: order of steps",
+    "a": "1. Patient serum + antigen + complement\n2. If antibodies are present, complement gets used up (fixed)\n3. Add sheep RBCs + anti-sheep antibodies\n4. No lysis = positive. Lysis = negative."
   },
   {
     "sec": "5 · Old Material",
@@ -713,6 +773,11 @@
     "sec": "5 · Old Material",
     "q": "Gram stain",
     "a": "Gram+ = purple (thick wall). Gram− = pink (thin wall)."
+  },
+  {
+    "sec": "5 · Old Material",
+    "q": "Gram stain: order of steps",
+    "a": "1. Crystal violet (primary stain)\n2. Iodine (mordant)\n3. Alcohol (decolorizer)\n4. Safranin (counterstain)"
   },
   {
     "sec": "5 · Old Material",
